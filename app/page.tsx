@@ -7,7 +7,7 @@ import GlowCard from "@/components/ui/GlowCard";
 import AnimatedCounter from "@/components/ui/AnimatedCounter";
 import Marquee from "@/components/ui/Marquee";
 import TestimonialsSection from "@/components/ui/TestimonialsSection";
-import HeroSlider from "@/components/ui/HeroSlider";
+import HeroGrowthShowcase from "@/components/ui/HeroGrowthShowcase";
 import PlatformsSection from "@/components/ui/PlatformsSection";
 import ComparisonSection from "@/components/ui/ComparisonSection";
 import FaqSection from "@/components/ui/FaqSection";
@@ -101,8 +101,8 @@ export default function Home() {
                 ease: [0.215, 0.61, 0.355, 1],
               }}
               className={`inline-block mr-3 sm:mr-5 ${word.toLowerCase() === "viral"
-                  ? "text-gradient-cyan drop-shadow-[0_0_20px_rgba(57,215,255,0.45)]"
-                  : ""
+                ? "text-gradient-cyan drop-shadow-[0_0_20px_rgba(57,215,255,0.45)]"
+                : ""
                 }`}
             >
               {word}
@@ -135,14 +135,14 @@ export default function Home() {
           </Button>
         </motion.div>
 
-        {/* Dynamic Hero Campaign Slider */}
+        {/* Interactive Viral Growth Engine Showcase */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.1, duration: 0.8 }}
           className="w-full"
         >
-          <HeroSlider />
+          <HeroGrowthShowcase />
         </motion.div>
       </section>
 
