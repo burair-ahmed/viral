@@ -124,7 +124,7 @@ export default function PodcastPage() {
         </div>
 
         {/* Broadcast Audio Waveform & Metrics Ticker */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto p-6 rounded-2xl border border-accent-cyan-dim/20 bg-bg-secondary/40 backdrop-blur-md">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto p-6 rounded-2xl border border-accent-cyan-dim/20 bg-bg-secondary/40 backdrop-blur-md">
           <div className="flex flex-col items-center">
             <span className="font-display font-black text-2xl sm:text-3xl text-white">4K UHD</span>
             <span className="text-[11px] uppercase tracking-wider text-white/50 font-semibold mt-1">
@@ -135,12 +135,6 @@ export default function PodcastPage() {
             <span className="font-display font-black text-2xl sm:text-3xl text-[#39D7FF]">100% Raw</span>
             <span className="text-[11px] uppercase tracking-wider text-white/50 font-semibold mt-1">
               Zero PR Scripts
-            </span>
-          </div>
-          <div className="flex flex-col items-center">
-            <span className="font-display font-black text-2xl sm:text-3xl text-white">Shure SM7B</span>
-            <span className="text-[11px] uppercase tracking-wider text-white/50 font-semibold mt-1">
-              Broadcast Audio
             </span>
           </div>
           <div className="flex flex-col items-center">
