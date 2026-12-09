@@ -1277,5 +1277,253 @@ Speed isn't magic. It comes from preparation done before any trend appears:
 With those in place, a trend becomes a few hours of work instead of a scramble.
     `,
   },
+  {
+    slug: "trendjacking-when-to-join-and-when-to-stay-away",
+    title: "Trendjacking: When to Join a Trend and When to Stay Away",
+    excerpt:
+      "Saying no to a viral sound is part of the job. Here is our five-question trendjacking filter, the sensitive topics we never touch in Pakistan, and the screenshot test we run before posting.",
+    category: "TikTok Marketing",
+    readTime: "5 min read",
+    date: "December 9, 2026",
+    author: authors.dai,
+    coverGradient: "from-cyan-500/20 via-blue-600/10 to-transparent",
+    tags: ["Trendjacking", "Brand Safety", "Reels Strategy", "TikTok Pakistan", "Social Media"],
+    keyTakeaways: [
+      "Run every trend through a 5-question filter: origin, brand voice, original angle, brand safety, and timing.",
+      "Two 'no' answers kill the idea; one 'not sure' gets a second opinion outside the immediate team.",
+      "Stay away from tragedies, political crises, unverified sounds, and trends tied to a real person's embarrassment.",
+      "Apply the screenshot test: if the post gets screenshotted without context, would the client comfortably defend it?",
+    ],
+    content: `
+A few months ago, a sound was blowing up on Reels and a client's team asked us, "Can we do this one?" It was funny, it was everywhere, and the brand was a clinic. We said no. Two weeks later, another brand in the same space used it, and the comments were not kind.
+
+Saying no to a trend is part of the job. Here's how we decide, and the mistakes that taught us.
+
+## What Trendjacking Is (and Isn't)
+
+Trendjacking means using something already popular — such as a meme, sound, hashtag, news moment, or cultural event — to get attention for a brand. It works because the audience already understands the reference. It fails when the brand is only borrowing attention and adds nothing.
+
+A good trendjack feels like the brand belongs in the conversation. A bad one feels like someone's uncle trying to use slang.
+
+## Our Five-Question Filter
+
+Before any trend goes to the client, it has to pass this:
+
+1. Do we understand where it came from? We search the origin every time.
+2. Does it fit the brand's voice? Our brand voice sheets decide this, not our mood.
+3. Can we add something of our own? If we'd just repeat the meme, we skip it.
+4. Is it safe? No politics, religion, tragedies, court cases, or anything tied to someone's suffering.
+5. Is it still early? If everyone has already done it, we're late.
+
+Two "no" answers kill the idea. One "not sure" gets a second opinion from someone outside the team.
+
+## When We Join
+
+We say yes when the trend matches something the brand actually knows or does. A food brand joining a "what's in my bag" format with its own ingredients works. A software company joining a trend about Monday meetings works, because the audience lives that problem.
+
+We also lean toward trends where the format is neutral — like a template, an audio style, or a challenge — rather than a joke tied to a specific person or event.
+
+## When We Stay Away
+
+- Sensitive events: A tragedy, a disaster, or a political crisis. Brands joining these look opportunistic, and in Pakistan, where public sentiment can turn quickly, the backlash is fast.
+- Religious content: Especially around Ramadan, Muharram, and Eid, unless the message is genuinely respectful and approved by the client.
+- Trends that clash with the brand's personality: A trusted financial advisor doing a dance is a risk.
+- Anything we can't verify: If we can't tell what a sound or phrase means, we don't touch it.
+- Trends tied to a real person's embarrassment: Turning someone's bad day into a brand joke isn't worth the views.
+
+## A Rule for Speed
+
+Trends move fast, but we still sleep on anything that feels borderline. If we're excited and a little nervous, we take a break and look again in the morning. A post can be a day late. It can't be un-posted once screenshots are out.
+
+## What Went Wrong
+
+- We used a sound with a context we didn't know: A follower explained it in the comments. We deleted the post, but a few people had already shared it.
+- We joined late: By the time we posted, the format already felt old.
+- We forced a trend onto the wrong brand: The video got views, but the comments were "what does this have to do with them?"
+- We chased reach and forgot the audience: Followers from that post never became customers.
+
+If we could redo one thing, we'd write the "never touch" list for each client before the first trend came along, instead of arguing about it in the middle of a crisis.
+
+## A Simple Test Before You Post
+
+> Ask yourself: "If this post gets screenshotted without context, would the client be comfortable defending it?" If the answer is no, don't post it.
+
+## The Bottom Line
+
+Trends are a useful tool, not a requirement. A brand that skips twelve trends and posts a strong one that fits will do better than a brand that joins everything.
+    `,
+  },
+  {
+    slug: "trend-based-content-calendar-for-multiple-brands",
+    title: "How to Run a Trend-Based Content Calendar for 3+ Brands Without Them Sounding the Same",
+    excerpt:
+      "When you manage multiple accounts off the same trends, it is easy for them to blur together. Here is the shared-calendar, 60/25/15 slot, and approval system we use across 3+ brands.",
+    category: "Content Strategy",
+    readTime: "5 min read",
+    date: "December 9, 2026",
+    author: authors.armash,
+    coverGradient: "from-cyan-500/20 via-blue-600/10 to-transparent",
+    tags: ["Content Calendar", "Agency Operations", "Multi-Brand", "Trend Strategy", "Workflow"],
+    keyTakeaways: [
+      "Use one shared calendar in Google Sheets with separate tabs or lanes per brand so overlaps are immediately visible.",
+      "Split each month into 60% planned core content, 25% open trend slots, and 15% ready-made backup content.",
+      "When two brands use the same trend, assign distinct angles upfront and stagger the posting days.",
+      "Set a single approver and a clear reply window per client — if they miss the window, skip the trend cleanly.",
+    ],
+    content: `
+When we started managing three brands at once, we made a mistake we didn't notice for weeks. A trending format got used for all three, with similar captions, similar edits, and the same hook. A client pointed it out: "Isn't this the same video as the other account?" It was, almost.
+
+Running multiple brands off the same trends is easy. Making each one sound like itself is where the work is.
+
+## Start With One Calendar, but Separate Lanes
+
+We keep one shared calendar in Google Sheets, with a separate row or tab for each brand. Every post has the same fields:
+
+- Brand, platform, and date
+- Content type (trend, educational, product, behind the scenes)
+- Hook and caption draft
+- Owner and approval status
+
+Seeing all brands in one place lets us spot overlaps. Separate lanes keep each brand's tone from leaking into another's.
+
+## Split Content Into Fixed and Flexible Slots
+
+We don't fill the whole month with trends. For each brand, we plan something like:
+
+- Core content (about 60%): educational posts, product features, testimonials — planned in advance.
+- Trend slots (about 25%): left open for trends that actually fit the brand.
+- Backup content (about 15%): ready-made posts for slow weeks or missed trends.
+
+Open slots mean we can react to a trend without wrecking the plan. Backup content means we never post filler just to hit a number.
+
+## One Trend, Three Different Takes
+
+When a trend fits more than one brand, we assign each a different angle before anyone writes a word. For example, a "day in my life" format could be:
+
+- For a restaurant: a kitchen prep morning
+- For a clothing brand: a packing orders day
+- For a clinic: a front-desk routine, with the doctor's approval
+
+Same format, three different stories, three different voices. We also stagger the posting days, so followers who see more than one brand don't notice the pattern.
+
+## Don't Let Trends Drive Every Brand
+
+Some brands shouldn't use trends much at all. A premium or professional brand can lose credibility by joining every meme. We decide each brand's trend comfort level at the start: high, medium, or low. A low-comfort brand gets only a couple of trend-based posts a month, if any.
+
+## The Weekly Rhythm That Keeps It Manageable
+
+- Monday: one person scans trends and shares a shortlist with the team
+- Tuesday: we match trends to brands and drop the ones that don't fit
+- Wednesday and Thursday: production
+- Friday: schedule next week, and review last week's numbers
+
+Our review is simple: what got saves, shares, or messages, and what didn't.
+
+## Approvals Across Multiple Clients
+
+Approvals are where speed dies. For each brand, we agree in writing on:
+
+- Who approves (one person, not a group chat)
+- How long they have to reply for trend content (usually a few hours)
+- What's pre-approved, like certain topics, hashtags, and caption styles
+
+If the client doesn't reply in time, we skip the trend. We don't post without approval.
+
+## What Went Wrong
+
+- We reused captions between brands: Followers noticed.
+- We let one client's busy week set the schedule for everyone: Now each brand has its own buffer.
+- We tracked results in separate files: We missed which formats worked across brands. Now it's one sheet.
+- We tried too many trends: Quality dropped. We cut back to two or three good ones per brand per month.
+
+## What We'd Tell an Agency Starting Out
+
+Build the system before taking on the third brand. One calendar, one approval rule per client, and one brand voice sheet are what make multiple accounts sustainable.
+    `,
+  },
+  {
+    slug: "how-to-build-brand-voice-guide-for-clients",
+    title: "How to Build a Brand Voice Guide for Each Client You Manage",
+    excerpt:
+      "When organic posts sound casual and ads sound like a government notice, customers notice. Here is the one-to-two-page brand voice guide we build in week one for every client.",
+    category: "Content Strategy",
+    readTime: "5 min read",
+    date: "December 9, 2026",
+    author: authors.ashraf,
+    coverGradient: "from-cyan-500/20 via-blue-600/10 to-transparent",
+    tags: ["Brand Voice", "Copywriting", "Client Onboarding", "Agency Systems", "Pakistan Marketing"],
+    keyTakeaways: [
+      "Keep the brand voice guide to 1–2 pages focused on writing examples, not a 20-page design book.",
+      "Start with a 30–45 minute client interview covering personality, language mix (English, Urdu, Roman Urdu), and off-limit topics.",
+      "Include concrete 'Do and Don't' rewrites and three sample captions — writers copy examples far better than adjectives.",
+      "Test the guide by having two team members write the same promo announcement and check if they sound like one brand.",
+    ],
+    content: `
+Early on, we handled a client's Instagram and their ad copy as two separate jobs. The posts sounded friendly and casual. The ads sounded like a government notice. A customer commented, "Is this the same company?"
+
+That's what a missing brand voice looks like. Here's the one-to-two-page guide we now build for every client in the first week.
+
+## What a Brand Voice Guide Is
+
+It's a short document that tells anyone who writes for the brand how it should sound. It covers tone, words, what to avoid, and a few real examples. It isn't a brand book with logos and colours. It's a writing guide.
+
+It also solves a practical problem: when a new person joins the team, or a freelancer writes one post, the brand still sounds like itself.
+
+## How We Build It: The Client Interview
+
+We start with a 30 to 45 minute conversation, in person or on a call, with the owner or marketing lead. We ask:
+
+- How would you describe the brand if it were a person?
+- Who are your customers, and how do they talk?
+- Which brands do you like the sound of, and which do you hate?
+- What words do you always use, and which do you never want to see?
+- What topics are off limits?
+- Do you want English, Urdu, Roman Urdu, or a mix?
+
+The language question matters in Pakistan. A brand talking to young Karachi customers and a brand talking to business owners in Lahore will use very different mixes.
+
+We also read the client's old posts, website copy, and customer messages. Customers' own words often tell us more than the brand's.
+
+## What Goes in the Guide
+
+Our guides are one to two pages, and each includes:
+
+- Voice in three words, for example "warm, direct, a little funny"
+- Who we're talking to, in one sentence
+- Do and don't examples, such as "Say: 'Your order's on its way.' Don't say: 'Your consignment has been dispatched.'"
+- Language rules, including the Urdu-English balance, emojis, and punctuation
+- Words to use and words to avoid
+- Topics to never touch
+- Three sample captions that sound exactly right
+
+The samples do the most work. People copy examples far more reliably than they follow adjectives.
+
+## Test It Before You Rely on It
+
+We take one plain message, such as a sale announcement, and ask two team members to write it using only the guide. If the two versions sound like the same brand, the guide works. If they don't, it's too vague and we tighten it.
+
+Then we show the client two or three sample posts and ask, "Does this sound like you?" Their reaction usually tells us what's missing.
+
+## Keep It Alive
+
+A guide that sits in a folder is useless. We:
+
+- Link it inside our content calendar, so it's one click from every post
+- Review it every three months with the client
+- Update the samples when something performs especially well
+- Use it in trend decisions, since it tells us if a trend fits the brand or not
+
+## What Went Wrong
+
+- Our first guides were too long: Nobody read five pages. We cut to two.
+- We used vague words like "professional" and "friendly": Every brand says that. Examples work better.
+- We forgot to cover customer service replies: The posts sounded one way and the comment replies sounded another.
+- We didn't get sign-off: One client rejected a tone we'd all agreed on. Now they approve the guide in writing.
+
+## Why It Saves Time
+
+Writing the guide takes us about 3 to 4 hours per client. It saves much more than that in revisions. Approval rounds drop because the client has already agreed on how the brand should sound, and anyone on the team can pick up the account without a long handover.
+    `,
+  },
 ];
 
