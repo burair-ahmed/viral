@@ -47,7 +47,7 @@ export default function NotFound() {
       {/* Ambient background glow orbs */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] sm:w-[550px] md:w-[700px] h-[350px] sm:h-[550px] md:h-[700px] bg-radial from-[#168BFF]/15 via-[#39D7FF]/5 to-transparent blur-3xl -z-10"
+        className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] sm:w-[550px] md:w-[700px] h-[350px] sm:h-[550px] md:h-[700px] bg-radial from-[#00B8D4]/15 via-[#00F0FF]/5 to-transparent blur-3xl -z-10"
       />
       
       {/* Decorative cyber grid lines */}
@@ -62,13 +62,13 @@ export default function NotFound() {
           initial={{ opacity: 0, y: -15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-bg-secondary/70 border border-accent-cyan/30 text-accent-highlight text-xs font-mono uppercase tracking-widest backdrop-blur-md mb-6 shadow-[0_0_15px_rgba(22,139,255,0.2)]"
+          className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-bg-secondary/70 border border-accent-cyan/30 text-accent-highlight text-xs font-mono uppercase tracking-widest backdrop-blur-md mb-6 shadow-[0_0_15px_rgba(0, 184, 212,0.2)]"
         >
           <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#39D7FF] opacity-75"></span>
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-[#168BFF]"></span>
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#00F0FF] opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-[#00B8D4]"></span>
           </span>
-          <Terminal size={14} className="text-[#39D7FF]" />
+          <Terminal size={14} className="text-[#00F0FF]" />
           <span>Error 404 // Signal Lost</span>
         </motion.div>
 
@@ -80,14 +80,14 @@ export default function NotFound() {
           className="relative select-none my-2 sm:my-4"
         >
           {/* Background Blurred Aura */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#168BFF]/20 via-[#39D7FF]/30 to-[#168BFF]/20 blur-2xl transform scale-110 pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#00B8D4]/20 via-[#00F0FF]/30 to-[#00B8D4]/20 blur-2xl transform scale-110 pointer-events-none" />
 
           {/* 404 Typography */}
           <div className="relative font-display font-black text-8xl sm:text-9xl md:text-[13rem] leading-none tracking-tighter">
-            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white via-[#8ec5fc] to-[#168BFF] drop-shadow-[0_0_35px_rgba(22,139,255,0.45)]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white via-[#8ec5fc] to-[#00B8D4] drop-shadow-[0_0_35px_rgba(0, 184, 212,0.45)]">
               4
             </span>
-            <span className="relative inline-block text-transparent bg-clip-text bg-gradient-to-b from-[#39D7FF] via-[#168BFF] to-[#0B1A4A] drop-shadow-[0_0_45px_rgba(57,215,255,0.6)] mx-1">
+            <span className="relative inline-block text-transparent bg-clip-text bg-gradient-to-b from-[#00F0FF] via-[#00B8D4] to-[#071624] drop-shadow-[0_0_45px_rgba(0, 240, 255,0.6)] mx-1">
               0
               {/* Radar pulse scanning effect inside the zero */}
               <motion.span
@@ -100,10 +100,10 @@ export default function NotFound() {
                   repeat: Infinity,
                   ease: "easeInOut",
                 }}
-                className="absolute inset-2 sm:inset-4 rounded-full border border-[#39D7FF]/40 pointer-events-none -z-10"
+                className="absolute inset-2 sm:inset-4 rounded-full border border-[#00F0FF]/40 pointer-events-none -z-10"
               />
             </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white via-[#8ec5fc] to-[#168BFF] drop-shadow-[0_0_35px_rgba(22,139,255,0.45)]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white via-[#8ec5fc] to-[#00B8D4] drop-shadow-[0_0_35px_rgba(0, 184, 212,0.45)]">
               4
             </span>
           </div>
@@ -112,9 +112,9 @@ export default function NotFound() {
           <motion.div
             animate={{ y: [-4, 4, -4] }}
             transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute -top-3 right-0 sm:right-6 bg-[#0B1A4A]/90 border border-accent-cyan/40 px-3 py-1 rounded-md text-[11px] font-mono text-[#39D7FF] shadow-glow backdrop-blur-sm hidden sm:flex items-center gap-1.5"
+            className="absolute -top-3 right-0 sm:right-6 bg-[#071624]/90 border border-accent-cyan/40 px-3 py-1 rounded-md text-[11px] font-mono text-[#00F0FF] shadow-glow backdrop-blur-sm hidden sm:flex items-center gap-1.5"
           >
-            <Sparkles size={12} className="text-[#39D7FF]" />
+            <Sparkles size={12} className="text-[#00F0FF]" />
             <span>PAGE_NOT_FOUND</span>
           </motion.div>
         </motion.div>
@@ -181,7 +181,7 @@ export default function NotFound() {
                 <Link
                   key={idx}
                   href={item.href}
-                  className="group relative p-5 rounded-xl bg-[#0B1A4A]/40 border border-accent-cyan-dim/20 hover:border-accent-cyan/60 backdrop-blur-md transition-all duration-300 hover:shadow-[0_0_25px_rgba(22,139,255,0.25)] hover:-translate-y-1 flex flex-col justify-between"
+                  className="group relative p-5 rounded-xl bg-[#071624]/40 border border-accent-cyan-dim/20 hover:border-accent-cyan/60 backdrop-blur-md transition-all duration-300 hover:shadow-[0_0_25px_rgba(0, 184, 212,0.25)] hover:-translate-y-1 flex flex-col justify-between"
                 >
                   {/* Subtle hover gradient flare */}
                   <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-accent-cyan/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />

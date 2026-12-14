@@ -57,13 +57,13 @@ export default function FaqSection() {
 
       {/* Header */}
       <div className="text-center max-w-2xl mx-auto mb-16 relative z-10">
-        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-sm text-xs font-bold uppercase tracking-widest text-[#168BFF] mb-4">
-          <HelpCircle size={12} className="text-[#39D7FF]" />
+        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-sm text-xs font-bold uppercase tracking-widest text-[#00B8D4] mb-4">
+          <HelpCircle size={12} className="text-[#00F0FF]" />
           Frequently Asked Questions
         </div>
         <h2 className="font-display text-3xl sm:text-5xl font-black uppercase tracking-tight text-white mb-4">
           Everything you need <br />
-          <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(57,215,255,0.45)]">
+          <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.45)]">
             to know before scaling
           </span>
         </h2>
@@ -81,7 +81,7 @@ export default function FaqSection() {
               key={index}
               className={`rounded-2xl border transition-all duration-300 overflow-hidden ${
                 isOpen
-                  ? "border-[#39D7FF]/50 bg-bg-secondary/50 shadow-[0_0_25px_rgba(57,215,255,0.15)]"
+                  ? "border-[#00F0FF]/50 bg-bg-secondary/50 shadow-[0_0_25px_rgba(0, 240, 255,0.15)]"
                   : "border-accent-cyan-dim/20 bg-bg-secondary/25 hover:border-accent-cyan-dim/40"
               }`}
             >

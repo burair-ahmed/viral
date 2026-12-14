@@ -147,7 +147,7 @@ export default function HeroSlider() {
       onMouseLeave={() => setIsPaused(false)}
     >
       {/* Outer Card with Cyber Glow */}
-      <div className="relative rounded-2xl md:rounded-3xl border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-xl p-6 sm:p-8 md:p-10 shadow-[0_0_50px_rgba(22,139,255,0.15)] overflow-hidden">
+      <div className="relative rounded-2xl md:rounded-3xl border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-xl p-6 sm:p-8 md:p-10 shadow-[0_0_50px_rgba(0, 184, 212,0.15)] overflow-hidden">
         {/* Ambient background gradient */}
         <div
           className={`absolute inset-0 bg-gradient-to-br ${slide.gradient} transition-all duration-700 pointer-events-none`}
@@ -158,7 +158,7 @@ export default function HeroSlider() {
           <div className="flex items-center gap-2">
             <span className="flex h-2.5 w-2.5 rounded-full bg-accent-cyan animate-ping" />
             <span className="text-xs font-bold tracking-widest uppercase text-accent-cyan flex items-center gap-1.5">
-              <Flame size={14} className="text-[#39D7FF]" />
+              <Flame size={14} className="text-[#00F0FF]" />
               Live Viral Campaign Showcase
             </span>
           </div>
@@ -202,7 +202,7 @@ export default function HeroSlider() {
                 <span className="text-xs font-semibold uppercase tracking-wider text-accent-cyan-dim bg-accent-cyan-glow/10 px-2.5 py-1 rounded-md border border-accent-cyan-dim/20">
                   {slide.category}
                 </span>
-                <span className="text-xs font-bold text-[#39D7FF] bg-[#39D7FF]/10 px-2.5 py-1 rounded-md border border-[#39D7FF]/30">
+                <span className="text-xs font-bold text-[#00F0FF] bg-[#00F0FF]/10 px-2.5 py-1 rounded-md border border-[#00F0FF]/30">
                   {slide.badge}
                 </span>
               </div>
@@ -220,16 +220,16 @@ export default function HeroSlider() {
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 w-full mb-6">
                 <div className="p-3 rounded-xl bg-bg-primary/60 border border-accent-cyan-dim/20 flex flex-col">
                   <span className="text-[10px] font-bold text-white/50 uppercase tracking-wider flex items-center gap-1">
-                    <Eye size={11} className="text-[#39D7FF]" /> Views
+                    <Eye size={11} className="text-[#00F0FF]" /> Views
                   </span>
-                  <span className="font-display font-black text-lg sm:text-xl text-[#39D7FF]">
+                  <span className="font-display font-black text-lg sm:text-xl text-[#00F0FF]">
                     {slide.metrics.views}
                   </span>
                 </div>
 
                 <div className="p-3 rounded-xl bg-bg-primary/60 border border-accent-cyan-dim/20 flex flex-col">
                   <span className="text-[10px] font-bold text-white/50 uppercase tracking-wider flex items-center gap-1">
-                    <TrendingUp size={11} className="text-[#39D7FF]" /> Growth
+                    <TrendingUp size={11} className="text-[#00F0FF]" /> Growth
                   </span>
                   <span className="font-display font-black text-lg sm:text-xl text-white">
                     {slide.metrics.growth}
@@ -238,7 +238,7 @@ export default function HeroSlider() {
 
                 <div className="p-3 rounded-xl bg-bg-primary/60 border border-accent-cyan-dim/20 flex flex-col">
                   <span className="text-[10px] font-bold text-white/50 uppercase tracking-wider flex items-center gap-1">
-                    <Share2 size={11} className="text-[#39D7FF]" /> Shares
+                    <Share2 size={11} className="text-[#00F0FF]" /> Shares
                   </span>
                   <span className="font-display font-black text-lg sm:text-xl text-white">
                     {slide.metrics.shares}
@@ -247,7 +247,7 @@ export default function HeroSlider() {
 
                 <div className="p-3 rounded-xl bg-bg-primary/60 border border-accent-cyan-dim/20 flex flex-col">
                   <span className="text-[10px] font-bold text-white/50 uppercase tracking-wider flex items-center gap-1">
-                    <Sparkles size={11} className="text-[#39D7FF]" /> ROI
+                    <Sparkles size={11} className="text-[#00F0FF]" /> ROI
                   </span>
                   <span className="font-display font-black text-lg sm:text-xl text-accent-cyan">
                     {slide.metrics.roi}
@@ -259,7 +259,7 @@ export default function HeroSlider() {
               <div className="flex flex-wrap items-center gap-4">
                 <Link
                   href={slide.caseStudyUrl}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-accent-cyan-glow/20 border border-accent-cyan-dim/40 text-xs font-bold uppercase tracking-widest text-[#39D7FF] hover:bg-[#39D7FF] hover:text-bg-primary transition-all duration-300"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-accent-cyan-glow/20 border border-accent-cyan-dim/40 text-xs font-bold uppercase tracking-widest text-[#00F0FF] hover:bg-[#00F0FF] hover:text-bg-primary transition-all duration-300"
                 >
                   <span>Read Breakdown</span>
                   <ArrowUpRight size={14} />
@@ -280,7 +280,7 @@ export default function HeroSlider() {
 
             {/* Right Video / Visual Card Mockup */}
             <div className="lg:col-span-5 flex justify-center w-full">
-              <div className="relative w-full max-w-[320px] aspect-[9/13] rounded-2xl border-2 border-accent-cyan-dim/40 bg-gradient-to-b from-[#0B1A4A] to-[#06112F] p-4 flex flex-col justify-between overflow-hidden shadow-[0_0_30px_rgba(22,139,255,0.25)]">
+              <div className="relative w-full max-w-[320px] aspect-[9/13] rounded-2xl border-2 border-accent-cyan-dim/40 bg-gradient-to-b from-[#071624] to-[#030A12] p-4 flex flex-col justify-between overflow-hidden shadow-[0_0_30px_rgba(0, 184, 212,0.25)]">
                 {/* Circuit Grid texture */}
                 <div className="absolute inset-0 bg-circuit-grid opacity-25 pointer-events-none" />
 
@@ -297,8 +297,8 @@ export default function HeroSlider() {
 
                 {/* Center Visual: Animated Play Soundwave */}
                 <div className="relative z-10 flex flex-col items-center justify-center gap-4 my-auto">
-                  <div className="w-16 h-16 rounded-full bg-accent-cyan-glow/25 border-2 border-[#39D7FF] flex items-center justify-center text-[#39D7FF] shadow-[0_0_25px_rgba(57,215,255,0.4)] hover:scale-110 transition-transform cursor-pointer">
-                    <Play size={24} fill="#39D7FF" className="ml-1" />
+                  <div className="w-16 h-16 rounded-full bg-accent-cyan-glow/25 border-2 border-[#00F0FF] flex items-center justify-center text-[#00F0FF] shadow-[0_0_25px_rgba(0, 240, 255,0.4)] hover:scale-110 transition-transform cursor-pointer">
+                    <Play size={24} fill="#00F0FF" className="ml-1" />
                   </div>
 
                   {/* Soundwave bars animation */}
@@ -306,7 +306,7 @@ export default function HeroSlider() {
                     {[40, 75, 100, 60, 90, 45, 80, 50, 95, 30].map((h, i) => (
                       <span
                         key={i}
-                        className="w-1 bg-gradient-to-t from-accent-cyan to-[#39D7FF] rounded-full animate-pulse"
+                        className="w-1 bg-gradient-to-t from-accent-cyan to-[#00F0FF] rounded-full animate-pulse"
                         style={{
                           height: `${h}%`,
                           animationDelay: `${i * 0.15}s`,
@@ -326,7 +326,7 @@ export default function HeroSlider() {
                   <span className="text-[10px] font-bold uppercase tracking-wider text-white/50 block">
                     Verified Outcome
                   </span>
-                  <span className="font-display font-black text-sm text-[#39D7FF]">
+                  <span className="font-display font-black text-sm text-[#00F0FF]">
                     {slide.highlight}
                   </span>
                 </div>
@@ -346,7 +346,7 @@ export default function HeroSlider() {
                 aria-label={`Go to slide ${idx + 1}`}
                 className={`transition-all duration-300 rounded-full h-2 ${
                   current === idx
-                    ? "w-8 sm:w-12 bg-gradient-to-r from-accent-cyan to-[#39D7FF] shadow-[0_0_10px_rgba(57,215,255,0.6)]"
+                    ? "w-8 sm:w-12 bg-gradient-to-r from-accent-cyan to-[#00F0FF] shadow-[0_0_10px_rgba(0, 240, 255,0.6)]"
                     : "w-2 bg-white/20 hover:bg-white/40"
                 }`}
               />

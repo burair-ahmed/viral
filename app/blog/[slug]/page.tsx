@@ -109,12 +109,12 @@ export default async function BlogPostPage({ params }: PageProps) {
           Insights
         </Link>
         <ChevronRight size={12} />
-        <span className="text-[#39D7FF] truncate max-w-[280px] sm:max-w-none">{post.title}</span>
+        <span className="text-[#00F0FF] truncate max-w-[280px] sm:max-w-none">{post.title}</span>
       </nav>
 
       {/* Category & Read Time Meta */}
       <div className="flex flex-wrap items-center gap-3 mb-6">
-        <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-accent-cyan-glow/20 border border-accent-cyan-dim/40 text-[#39D7FF]">
+        <span className="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-accent-cyan-glow/20 border border-accent-cyan-dim/40 text-[#00F0FF]">
           {post.category}
         </span>
         <span className="text-xs text-white/50 flex items-center gap-1">
@@ -138,12 +138,12 @@ export default async function BlogPostPage({ params }: PageProps) {
       {/* Author Bar */}
       <div className="flex items-center justify-between gap-4 p-4 rounded-xl border border-white/10 bg-bg-secondary/40 backdrop-blur-sm mb-10">
         <div className="flex items-center gap-3">
-          <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#39D7FF] shrink-0">
+          <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#00F0FF] shrink-0">
             <Image src={post.author.avatar} alt={post.author.name} fill className="object-cover" />
           </div>
           <div>
             <p className="font-display text-sm font-bold text-white">{post.author.name}</p>
-            <p className="text-xs text-[#39D7FF] font-medium">{post.author.role}</p>
+            <p className="text-xs text-[#00F0FF] font-medium">{post.author.role}</p>
           </div>
         </div>
 
@@ -157,13 +157,13 @@ export default async function BlogPostPage({ params }: PageProps) {
 
       {/* Key Takeaways Callout Box */}
       <div className="p-6 rounded-2xl border border-accent-cyan-dim/40 bg-gradient-to-br from-bg-secondary/80 to-bg-primary/90 backdrop-blur-md mb-12 shadow-glow/10">
-        <div className="flex items-center gap-2 text-[#39D7FF] font-display font-bold uppercase tracking-widest text-xs sm:text-sm mb-4">
+        <div className="flex items-center gap-2 text-[#00F0FF] font-display font-bold uppercase tracking-widest text-xs sm:text-sm mb-4">
           <Sparkles size={16} /> Key Strategic Takeaways
         </div>
         <ul className="space-y-3">
           {post.keyTakeaways.map((takeaway, index) => (
             <li key={index} className="flex items-start gap-3 text-xs sm:text-sm text-white/85 leading-relaxed">
-              <CheckCircle2 size={16} className="text-[#39D7FF] shrink-0 mt-0.5" />
+              <CheckCircle2 size={16} className="text-[#00F0FF] shrink-0 mt-0.5" />
               <span>{takeaway}</span>
             </li>
           ))}
@@ -196,7 +196,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               return (
                 <h3
                   key={idx}
-                  className="font-display text-lg sm:text-xl font-bold uppercase text-[#39D7FF] tracking-wide pt-4"
+                  className="font-display text-lg sm:text-xl font-bold uppercase text-[#00F0FF] tracking-wide pt-4"
                 >
                   {trimmed.replace("### ", "")}
                 </h3>
@@ -208,7 +208,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               return (
                 <blockquote
                   key={idx}
-                  className="p-4 my-4 border-l-4 border-[#39D7FF] bg-bg-secondary/40 rounded-r-xl italic text-white/90"
+                  className="p-4 my-4 border-l-4 border-[#00F0FF] bg-bg-secondary/40 rounded-r-xl italic text-white/90"
                 >
                   {trimmed.replace(/> /g, "")}
                 </blockquote>
@@ -231,7 +231,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                         return (
                           <tr
                             key={rIdx}
-                            className={isHeader ? "bg-bg-secondary text-[#39D7FF] font-bold" : "border-t border-white/5"}
+                            className={isHeader ? "bg-bg-secondary text-[#00F0FF] font-bold" : "border-t border-white/5"}
                           >
                             {cols.map((col, cIdx) => (
                               <td key={cIdx} className="p-3">
@@ -253,7 +253,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               return (
                 <pre
                   key={idx}
-                  className="p-4 my-4 rounded-xl bg-black/60 border border-accent-cyan-dim/30 text-xs sm:text-sm text-[#39D7FF] overflow-x-auto font-mono"
+                  className="p-4 my-4 rounded-xl bg-black/60 border border-accent-cyan-dim/30 text-xs sm:text-sm text-[#00F0FF] overflow-x-auto font-mono"
                 >
                   <code>{cleaned}</code>
                 </pre>
@@ -298,13 +298,13 @@ export default async function BlogPostPage({ params }: PageProps) {
 
       {/* Author Bio Box */}
       <div className="p-6 sm:p-8 my-12 rounded-2xl border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-md flex flex-col sm:flex-row gap-6 items-center sm:items-start text-center sm:text-left">
-        <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#39D7FF] shrink-0 shadow-[0_0_20px_rgba(57,215,255,0.25)]">
+        <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#00F0FF] shrink-0 shadow-[0_0_20px_rgba(0, 240, 255,0.25)]">
           <Image src={post.author.avatar} alt={post.author.name} fill className="object-cover" />
         </div>
         <div className="space-y-2">
           <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">
             <h3 className="font-display text-lg font-bold uppercase text-white">{post.author.name}</h3>
-            <span className="text-xs text-[#39D7FF] font-semibold">{post.author.role}</span>
+            <span className="text-xs text-[#00F0FF] font-semibold">{post.author.role}</span>
           </div>
           <p className="text-xs sm:text-sm text-white/70 leading-relaxed">{post.author.bio}</p>
           <p className="text-xs text-white/40 pt-2 border-t border-white/5">
@@ -324,17 +324,17 @@ export default async function BlogPostPage({ params }: PageProps) {
               <Link
                 key={rel.slug}
                 href={`/blog/${rel.slug}`}
-                className="group p-5 rounded-xl border border-accent-cyan-dim/20 bg-bg-secondary/40 hover:border-[#39D7FF]/40 transition-all flex flex-col justify-between"
+                className="group p-5 rounded-xl border border-accent-cyan-dim/20 bg-bg-secondary/40 hover:border-[#00F0FF]/40 transition-all flex flex-col justify-between"
               >
                 <div>
-                  <span className="text-[10px] font-bold uppercase text-[#39D7FF] tracking-wider block mb-2">
+                  <span className="text-[10px] font-bold uppercase text-[#00F0FF] tracking-wider block mb-2">
                     {rel.category} &bull; {rel.readTime}
                   </span>
-                  <h4 className="font-display text-sm sm:text-base font-bold text-white group-hover:text-[#39D7FF] transition-colors leading-snug">
+                  <h4 className="font-display text-sm sm:text-base font-bold text-white group-hover:text-[#00F0FF] transition-colors leading-snug">
                     {rel.title}
                   </h4>
                 </div>
-                <div className="mt-4 text-xs font-bold text-[#39D7FF] flex items-center gap-1">
+                <div className="mt-4 text-xs font-bold text-[#00F0FF] flex items-center gap-1">
                   Read Guide &rarr;
                 </div>
               </Link>
@@ -350,7 +350,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       <div className="mt-12 text-center">
         <Link
           href="/blog"
-          className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-accent-cyan-dim/30 bg-bg-secondary/50 text-[#39D7FF] text-xs font-bold uppercase tracking-widest hover:bg-[#39D7FF] hover:text-bg-primary transition-all duration-300"
+          className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-accent-cyan-dim/30 bg-bg-secondary/50 text-[#00F0FF] text-xs font-bold uppercase tracking-widest hover:bg-[#00F0FF] hover:text-bg-primary transition-all duration-300"
         >
           <ArrowLeft size={14} /> Back to All Insights
         </Link>

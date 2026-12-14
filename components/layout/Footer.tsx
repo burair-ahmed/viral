@@ -100,15 +100,15 @@ export default function Footer() {
             {/* Direct Agency Credentials & Address */}
             <div className="space-y-1.5 text-xs text-white/50 pt-2 border-t border-white/5">
               <p className="flex items-center gap-2">
-                <MapPin size={13} className="text-[#39D7FF] shrink-0" />
+                <MapPin size={13} className="text-[#00F0FF] shrink-0" />
                 Plot C/10/C, Street 7, Badar Commercial Phase 5, DHA, Karachi, PK
               </p>
               <p className="flex items-center gap-2">
-                <Mail size={13} className="text-[#39D7FF] shrink-0" />
+                <Mail size={13} className="text-[#00F0FF] shrink-0" />
                 info@viralmarketingsolution.com
               </p>
               <p className="flex items-center gap-2">
-                <Phone size={13} className="text-[#39D7FF] shrink-0" />
+                <Phone size={13} className="text-[#00F0FF] shrink-0" />
                 +92 311 4941631
               </p>
             </div>
@@ -123,7 +123,7 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   aria-label={social.label}
                   whileHover={{ rotate: 10, scale: 1.1 }}
-                  className="w-10 h-10 rounded-lg bg-bg-secondary border border-accent-cyan-dim/20 flex items-center justify-center text-[#FFFFFF]/80 hover:text-[#39D7FF] hover:border-[#39D7FF] transition-all duration-300 shadow-glow/10 hover:shadow-[0_0_15px_rgba(57,215,255,0.3)]"
+                  className="w-10 h-10 rounded-lg bg-bg-secondary border border-accent-cyan-dim/20 flex items-center justify-center text-[#FFFFFF]/80 hover:text-[#00F0FF] hover:border-[#00F0FF] transition-all duration-300 shadow-glow/10 hover:shadow-[0_0_15px_rgba(0, 240, 255,0.3)]"
                 >
                   {social.icon}
                 </motion.a>
@@ -142,7 +142,7 @@ export default function Footer() {
                   <li key={linkIndex}>
                     <Link
                       href={link.href}
-                      className="text-sm text-[#FFFFFF]/75 hover:text-[#39D7FF] hover:pl-1 transition-all duration-300"
+                      className="text-sm text-[#FFFFFF]/75 hover:text-[#00F0FF] hover:pl-1 transition-all duration-300"
                     >
                       {link.label}
                     </Link>

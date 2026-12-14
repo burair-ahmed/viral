@@ -82,9 +82,9 @@ export default function Home() {
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.5 }}
-          className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-sm text-xs font-bold uppercase tracking-widest text-[#168BFF] mb-8"
+          className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-sm text-xs font-bold uppercase tracking-widest text-[#00B8D4] mb-8"
         >
-          <Sparkles size={12} className="text-[#39D7FF]" />
+          <Sparkles size={12} className="text-[#00F0FF]" />
           Pakistan&apos;s Leading Viral Marketing Agency
         </motion.div>
 
@@ -101,7 +101,7 @@ export default function Home() {
                 ease: [0.215, 0.61, 0.355, 1],
               }}
               className={`inline-block mr-3 sm:mr-5 ${word.toLowerCase() === "viral"
-                ? "text-gradient-cyan drop-shadow-[0_0_20px_rgba(57,215,255,0.45)]"
+                ? "text-gradient-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.45)]"
                 : ""
                 }`}
             >
@@ -157,7 +157,7 @@ export default function Home() {
               >
                 <Share2
                   size={18}
-                  className={idx % 3 === 0 ? "text-[#39D7FF]" : "text-[#168BFF]"}
+                  className={idx % 3 === 0 ? "text-[#00F0FF]" : "text-[#00B8D4]"}
                 />
                 {tag}
               </span>
@@ -192,9 +192,9 @@ export default function Home() {
                     {service.description}
                   </p>
                 </div>
-                <div className="mt-6 flex items-center text-xs font-bold tracking-widest text-[#168BFF] hover:text-[#39D7FF] uppercase group cursor-pointer transition-colors">
+                <div className="mt-6 flex items-center text-xs font-bold tracking-widest text-[#00B8D4] hover:text-[#00F0FF] uppercase group cursor-pointer transition-colors">
                   See Our Work
-                  <ArrowRight size={14} className="ml-1 group-hover:translate-x-1 group-hover:text-[#39D7FF] transition-all" />
+                  <ArrowRight size={14} className="ml-1 group-hover:translate-x-1 group-hover:text-[#00F0FF] transition-all" />
                 </div>
               </div>
             </GlowCard>
@@ -212,7 +212,7 @@ export default function Home() {
                 value={stat.value}
                 decimals={stat.decimals}
                 suffix={stat.suffix}
-                className="text-4xl sm:text-6xl font-display font-black text-accent-cyan drop-shadow-[0_0_15px_rgba(57,215,255,0.4)] mb-2"
+                className="text-4xl sm:text-6xl font-display font-black text-accent-cyan drop-shadow-[0_0_15px_rgba(0, 240, 255,0.4)] mb-2"
               />
               <span className="text-xs sm:text-sm font-sans tracking-wider uppercase text-[#FFFFFF]/60 font-semibold max-w-[150px]">
                 {stat.label}

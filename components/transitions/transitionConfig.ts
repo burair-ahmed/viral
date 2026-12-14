@@ -3,8 +3,8 @@ export const transitionConfig = {
   gridRows: 10,
   duration: 1.25, // in seconds
   overlap: 0.45,   // overlap between outgoing and incoming in seconds
-  glowColor: "#168BFF",
-  glowBloom: "#39D7FF",
-  voidColor: "#06112F",
-  borderColor: "rgba(22, 139, 255, 0.45)",
+  glowColor: "#00B8D4",
+  glowBloom: "#00F0FF",
+  voidColor: "#030A12",
+  borderColor: "rgba(0, 184, 212, 0.45)",
 };

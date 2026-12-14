@@ -16,16 +16,16 @@ export default function DisclaimerPage() {
       {/* Breadcrumb / Back button */}
       <Link
         href="/"
-        className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-[#39D7FF] uppercase mb-8 hover:text-white transition-colors"
+        className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-[#00F0FF] uppercase mb-8 hover:text-white transition-colors"
       >
         <ArrowLeft size={14} /> Back to Home
       </Link>
 
       <div className="flex items-center gap-3 mb-4">
-        <div className="w-10 h-10 rounded-lg bg-accent-cyan-glow/15 border border-accent-cyan-dim/30 flex items-center justify-center text-[#39D7FF]">
+        <div className="w-10 h-10 rounded-lg bg-accent-cyan-glow/15 border border-accent-cyan-dim/30 flex items-center justify-center text-[#00F0FF]">
           <AlertCircle size={22} />
         </div>
-        <span className="text-xs font-bold uppercase tracking-widest text-[#39D7FF]">
+        <span className="text-xs font-bold uppercase tracking-widest text-[#00F0FF]">
           Legal & Compliance
         </span>
       </div>

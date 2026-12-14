@@ -35,22 +35,22 @@ export default function ComparisonSection() {
 
   const pillars = [
     {
-      icon: <Zap className="text-[#39D7FF]" size={24} />,
+      icon: <Zap className="text-[#00F0FF]" size={24} />,
       title: "Real-Time Trendjacking",
       desc: "Social media changes hourly. Our proprietary monitoring spots breakout sounds and formats before your competitors even wake up.",
     },
     {
-      icon: <BarChart3 className="text-[#39D7FF]" size={24} />,
+      icon: <BarChart3 className="text-[#00F0FF]" size={24} />,
       title: "Retention-Engineered Edits",
       desc: "Every cut, zoom, text caption, and sound effect is timed mathematically to keep viewers hooked past the 80% completion mark.",
     },
     {
-      icon: <Users className="text-[#39D7FF]" size={24} />,
+      icon: <Users className="text-[#00F0FF]" size={24} />,
       title: "150+ Creator Network",
       desc: "Access our exclusive roster of niche influencers, UGC creators, and on-camera talent across Pakistan, UAE, and the UK.",
     },
     {
-      icon: <Rocket className="text-[#39D7FF]" size={24} />,
+      icon: <Rocket className="text-[#00F0FF]" size={24} />,
       title: "Compounding Growth Funnel",
       desc: "We don't just generate views. We funnel attention into followers, email leads, and paying customers who keep re-ordering.",
     },
@@ -63,13 +63,13 @@ export default function ComparisonSection() {
 
       {/* Section Header */}
       <div className="text-center max-w-3xl mx-auto mb-16">
-        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-sm text-xs font-bold uppercase tracking-widest text-[#168BFF] mb-4">
-          <Flame size={12} className="text-[#39D7FF]" />
+        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-sm text-xs font-bold uppercase tracking-widest text-[#00B8D4] mb-4">
+          <Flame size={12} className="text-[#00F0FF]" />
           The Viral Advantage
         </div>
         <h2 className="font-display text-3xl sm:text-5xl font-black uppercase tracking-tight text-white mb-4">
           Why traditional marketing <br />
-          <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(57,215,255,0.45)]">
+          <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.45)]">
             is failing your brand
           </span>
         </h2>
@@ -113,16 +113,16 @@ export default function ComparisonSection() {
         </div>
 
         {/* Viral Marketing Card (Winning) */}
-        <div className="rounded-2xl border-2 border-accent-cyan bg-bg-secondary/50 backdrop-blur-md p-6 sm:p-8 flex flex-col justify-between shadow-[0_0_30px_rgba(22,139,255,0.25)] relative overflow-hidden">
+        <div className="rounded-2xl border-2 border-accent-cyan bg-bg-secondary/50 backdrop-blur-md p-6 sm:p-8 flex flex-col justify-between shadow-[0_0_30px_rgba(0, 184, 212,0.25)] relative overflow-hidden">
           {/* Neon Corner Accent */}
           <div className="absolute top-0 right-0 w-32 h-32 bg-accent-cyan/20 rounded-full blur-2xl pointer-events-none" />
 
           <div>
             <div className="flex items-center justify-between pb-4 border-b border-accent-cyan-dim/30 mb-6 relative z-10">
-              <span className="font-display text-lg sm:text-xl font-black uppercase tracking-wider text-[#39D7FF]">
+              <span className="font-display text-lg sm:text-xl font-black uppercase tracking-wider text-[#00F0FF]">
                 Viral Marketing Solution
               </span>
-              <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-accent-cyan-glow/20 text-[#39D7FF] border border-[#39D7FF]/40 shadow-glow/20">
+              <span className="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-accent-cyan-glow/20 text-[#00F0FF] border border-[#00F0FF]/40 shadow-glow/20">
                 The New Standard
               </span>
             </div>
@@ -130,7 +130,7 @@ export default function ComparisonSection() {
             <div className="flex flex-col gap-5 relative z-10">
               {comparisonItems.map((item, idx) => (
                 <div key={idx} className="flex items-start gap-3">
-                  <div className="w-6 h-6 rounded-full bg-accent-cyan-glow/25 border border-[#39D7FF] flex items-center justify-center text-[#39D7FF] shrink-0 mt-0.5 shadow-glow/15">
+                  <div className="w-6 h-6 rounded-full bg-accent-cyan-glow/25 border border-[#00F0FF] flex items-center justify-center text-[#00F0FF] shrink-0 mt-0.5 shadow-glow/15">
                     <Check size={14} />
                   </div>
                   <div>
@@ -153,7 +153,7 @@ export default function ComparisonSection() {
         {pillars.map((pillar, index) => (
           <div
             key={index}
-            className="rounded-2xl border border-accent-cyan-dim/20 bg-bg-secondary/30 backdrop-blur-md p-6 flex flex-col justify-between hover:border-[#39D7FF]/50 hover:shadow-[0_0_25px_rgba(57,215,255,0.15)] transition-all duration-300"
+            className="rounded-2xl border border-accent-cyan-dim/20 bg-bg-secondary/30 backdrop-blur-md p-6 flex flex-col justify-between hover:border-[#00F0FF]/50 hover:shadow-[0_0_25px_rgba(0, 240, 255,0.15)] transition-all duration-300"
           >
             <div>
               <div className="w-12 h-12 rounded-xl bg-accent-cyan-glow/15 border border-accent-cyan-dim/30 flex items-center justify-center mb-4 shadow-glow/10">

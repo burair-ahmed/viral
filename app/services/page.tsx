@@ -29,10 +29,10 @@ const services = [
       "Retargeting funnels",
       "Full-funnel ROAS optimization",
     ],
-    gradient: "from-[#168BFF]/20 to-[#39D7FF]/5",
-    border: "border-[#168BFF]/30",
-    glow: "hover:shadow-[0_0_40px_rgba(22,139,255,0.2)]",
-    iconColor: "text-[#168BFF]",
+    gradient: "from-[#00B8D4]/20 to-[#00F0FF]/5",
+    border: "border-[#00B8D4]/30",
+    glow: "hover:shadow-[0_0_40px_rgba(0, 184, 212,0.2)]",
+    iconColor: "text-[#00B8D4]",
   },
   {
     icon: "share2",
@@ -46,10 +46,10 @@ const services = [
       "Community management & engagement",
       "Analytics & monthly reporting",
     ],
-    gradient: "from-[#39D7FF]/20 to-[#168BFF]/5",
-    border: "border-[#39D7FF]/30",
-    glow: "hover:shadow-[0_0_40px_rgba(57,215,255,0.2)]",
-    iconColor: "text-[#39D7FF]",
+    gradient: "from-[#00F0FF]/20 to-[#00B8D4]/5",
+    border: "border-[#00F0FF]/30",
+    glow: "hover:shadow-[0_0_40px_rgba(0, 240, 255,0.2)]",
+    iconColor: "text-[#00F0FF]",
   },
   {
     icon: "globe",
@@ -63,7 +63,7 @@ const services = [
       "SEO-optimized architecture",
       "CMS integration & eCommerce",
     ],
-    gradient: "from-[#a78bfa]/20 to-[#39D7FF]/5",
+    gradient: "from-[#a78bfa]/20 to-[#00F0FF]/5",
     border: "border-[#a78bfa]/30",
     glow: "hover:shadow-[0_0_40px_rgba(167,139,250,0.2)]",
     iconColor: "text-[#a78bfa]",
@@ -97,7 +97,7 @@ const services = [
       "Chatbot & lead nurturing flows",
       "AI video & image generation",
     ],
-    gradient: "from-[#34d399]/20 to-[#39D7FF]/5",
+    gradient: "from-[#34d399]/20 to-[#00F0FF]/5",
     border: "border-[#34d399]/30",
     glow: "hover:shadow-[0_0_40px_rgba(52,211,153,0.2)]",
     iconColor: "text-[#34d399]",
@@ -225,7 +225,7 @@ export default function ServicesPage() {
           className="font-display text-4xl md:text-6xl font-black text-white leading-tight mb-6"
         >
           Our{" "}
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#168BFF] to-[#39D7FF]">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00B8D4] to-[#00F0FF]">
             Services
           </span>
         </motion.h1>
@@ -291,14 +291,14 @@ export default function ServicesPage() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="relative rounded-3xl border border-accent-cyan/20 bg-gradient-to-br from-[#168BFF]/10 to-[#39D7FF]/5 p-12 text-center overflow-hidden"
+            className="relative rounded-3xl border border-accent-cyan/20 bg-gradient-to-br from-[#00B8D4]/10 to-[#00F0FF]/5 p-12 text-center overflow-hidden"
           >
             <div className="absolute inset-0 bg-circuit-grid opacity-20 pointer-events-none" />
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[200px] bg-accent-cyan/10 rounded-full blur-[80px] pointer-events-none" />
             <div className="relative z-10">
               <h2 className="font-display text-3xl md:text-4xl font-black text-white mb-4">
                 Want to see what we can do for{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#168BFF] to-[#39D7FF]">
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00B8D4] to-[#00F0FF]">
                   your brand?
                 </span>
               </h2>
@@ -307,7 +307,7 @@ export default function ServicesPage() {
               </p>
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-[#168BFF] to-[#39D7FF] text-white font-bold text-sm tracking-wider uppercase shadow-[0_0_30px_rgba(57,215,255,0.35)] hover:shadow-[0_0_50px_rgba(57,215,255,0.5)] hover:scale-105 transition-all duration-300"
+                className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-[#00B8D4] to-[#00F0FF] text-white font-bold text-sm tracking-wider uppercase shadow-[0_0_30px_rgba(0, 240, 255,0.35)] hover:shadow-[0_0_50px_rgba(0, 240, 255,0.5)] hover:scale-105 transition-all duration-300"
               >
                 Get a Free Strategy Call
                 <ArrowRight size={16} />
@@ -339,7 +339,7 @@ export default function ServicesPage() {
               className="font-display text-3xl md:text-5xl font-black text-white"
             >
               What Our{" "}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#168BFF] to-[#39D7FF]">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00B8D4] to-[#00F0FF]">
                 Clients Say
               </span>
             </motion.h2>
@@ -354,7 +354,7 @@ export default function ServicesPage() {
                 whileInView="visible"
                 viewport={{ once: true, margin: "-40px" }}
                 variants={fadeUp}
-                className="relative group rounded-2xl border border-accent-cyan-dim/15 bg-bg-secondary/50 backdrop-blur-sm p-7 flex flex-col gap-5 hover:border-accent-cyan/30 hover:shadow-[0_0_30px_rgba(57,215,255,0.1)] transition-all duration-300"
+                className="relative group rounded-2xl border border-accent-cyan-dim/15 bg-bg-secondary/50 backdrop-blur-sm p-7 flex flex-col gap-5 hover:border-accent-cyan/30 hover:shadow-[0_0_30px_rgba(0, 240, 255,0.1)] transition-all duration-300"
               >
                 <Quote size={24} className="text-accent-cyan/40" />
 
@@ -369,7 +369,7 @@ export default function ServicesPage() {
                 </p>
 
                 <div className="flex items-center gap-3 pt-4 border-t border-white/10">
-                  <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#168BFF] to-[#39D7FF] flex items-center justify-center text-white font-bold text-sm shrink-0">
+                  <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#00B8D4] to-[#00F0FF] flex items-center justify-center text-white font-bold text-sm shrink-0">
                     {t.name.charAt(0)}
                   </div>
                   <div>

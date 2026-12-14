@@ -16,16 +16,16 @@ export default function CookiePolicyPage() {
       {/* Breadcrumb / Back button */}
       <Link
         href="/"
-        className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-[#39D7FF] uppercase mb-8 hover:text-white transition-colors"
+        className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-[#00F0FF] uppercase mb-8 hover:text-white transition-colors"
       >
         <ArrowLeft size={14} /> Back to Home
       </Link>
 
       <div className="flex items-center gap-3 mb-4">
-        <div className="w-10 h-10 rounded-lg bg-accent-cyan-glow/15 border border-accent-cyan-dim/30 flex items-center justify-center text-[#39D7FF]">
+        <div className="w-10 h-10 rounded-lg bg-accent-cyan-glow/15 border border-accent-cyan-dim/30 flex items-center justify-center text-[#00F0FF]">
           <Cookie size={22} />
         </div>
-        <span className="text-xs font-bold uppercase tracking-widest text-[#39D7FF]">
+        <span className="text-xs font-bold uppercase tracking-widest text-[#00F0FF]">
           Legal & Compliance
         </span>
       </div>
@@ -68,7 +68,7 @@ export default function CookiePolicyPage() {
               </p>
             </div>
             <div className="p-4 rounded-xl border border-accent-cyan-dim/30 bg-bg-secondary/40 md:col-span-2">
-              <h3 className="font-bold text-[#39D7FF] mb-1">Advertising & Google AdSense Cookies</h3>
+              <h3 className="font-bold text-[#00F0FF] mb-1">Advertising & Google AdSense Cookies</h3>
               <p className="text-xs text-white/70">
                 Used by Google and authorized third-party ad networks to serve relevant advertisements based on your prior
                 visits to our website or other sites on the web. These cookies prevent the same ad from showing continuously
@@ -104,7 +104,7 @@ export default function CookiePolicyPage() {
           <p>If you have any questions about our use of cookies, contact us at:</p>
           <p className="font-semibold text-white">
             Email:{" "}
-            <a href="mailto:info@viralmarketingsolution.com" className="text-[#39D7FF] underline">
+            <a href="mailto:info@viralmarketingsolution.com" className="text-[#00F0FF] underline">
               info@viralmarketingsolution.com
             </a>
           </p>

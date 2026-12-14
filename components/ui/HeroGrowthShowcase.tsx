@@ -44,7 +44,7 @@ const pillars: PillarItem[] = [
     statValue: "0–3 Sec",
     ctaLabel: "Read Hook Blueprint",
     ctaHref: "/blog/how-to-structure-3-second-hook-tiktok-reels-pakistan",
-    icon: <Video size={20} className="text-[#39D7FF]" />,
+    icon: <Video size={20} className="text-[#00F0FF]" />,
   },
   {
     id: "flywheel",
@@ -62,7 +62,7 @@ const pillars: PillarItem[] = [
     statValue: "Cost / Lead",
     ctaLabel: "Explore Our Services",
     ctaHref: "/services",
-    icon: <Target size={20} className="text-[#39D7FF]" />,
+    icon: <Target size={20} className="text-[#00F0FF]" />,
   },
   {
     id: "podcast",
@@ -80,7 +80,7 @@ const pillars: PillarItem[] = [
     statValue: "15 Pieces",
     ctaLabel: "See Podcast Setup",
     ctaHref: "/podcast",
-    icon: <Mic size={20} className="text-[#39D7FF]" />,
+    icon: <Mic size={20} className="text-[#00F0FF]" />,
   },
   {
     id: "trends",
@@ -98,7 +98,7 @@ const pillars: PillarItem[] = [
     statValue: "< 24 Hours",
     ctaLabel: "Read 24-Hr Playbook",
     ctaHref: "/blog/how-we-planned-content-around-trending-topic-under-24-hours",
-    icon: <Zap size={20} className="text-[#39D7FF]" />,
+    icon: <Zap size={20} className="text-[#00F0FF]" />,
   },
 ];
 
@@ -108,13 +108,13 @@ export default function HeroGrowthShowcase() {
 
   return (
     <div className="w-full max-w-5xl mx-auto mt-10 px-2 sm:px-0 text-left">
-      <div className="relative rounded-2xl border border-accent-cyan-dim/25 bg-bg-secondary/40 backdrop-blur-xl p-5 sm:p-8 shadow-[0_0_50px_rgba(22,139,255,0.12)] overflow-hidden">
+      <div className="relative rounded-2xl border border-accent-cyan-dim/25 bg-bg-secondary/40 backdrop-blur-xl p-5 sm:p-8 shadow-[0_0_50px_rgba(0, 184, 212,0.12)] overflow-hidden">
         <div className="absolute -top-24 -right-24 w-64 h-64 bg-accent-cyan/10 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute -bottom-24 -left-24 w-64 h-64 bg-[#168BFF]/10 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute -bottom-24 -left-24 w-64 h-64 bg-[#00B8D4]/10 rounded-full blur-3xl pointer-events-none" />
 
         {/* Header + Interactive Tabs */}
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-white/10">
-          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#39D7FF]">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#00F0FF]">
             <Sparkles size={14} />
             <span>The Viral Growth Engine</span>
           </div>
@@ -129,7 +129,7 @@ export default function HeroGrowthShowcase() {
                   onClick={() => setActiveId(pillar.id)}
                   className={`px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer border ${
                     isSelected
-                      ? "bg-[#39D7FF]/15 border-[#39D7FF] text-[#39D7FF] shadow-[0_0_15px_rgba(57,215,255,0.2)]"
+                      ? "bg-[#00F0FF]/15 border-[#00F0FF] text-[#00F0FF] shadow-[0_0_15px_rgba(0, 240, 255,0.2)]"
                       : "bg-white/5 border-white/10 text-white/60 hover:text-white hover:border-white/25"
                   }`}
                 >
@@ -170,7 +170,7 @@ export default function HeroGrowthShowcase() {
                     key={idx}
                     className="flex items-start gap-2 rounded-xl border border-white/10 bg-white/[0.03] p-3 text-xs text-white/80 leading-snug"
                   >
-                    <CheckCircle2 size={14} className="text-[#39D7FF] shrink-0 mt-0.5" />
+                    <CheckCircle2 size={14} className="text-[#00F0FF] shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -182,14 +182,14 @@ export default function HeroGrowthShowcase() {
                 <span className="text-[11px] font-bold uppercase tracking-widest text-white/45 block mb-1">
                   {active.statLabel}
                 </span>
-                <div className="font-display text-3xl sm:text-4xl font-black text-[#39D7FF] drop-shadow-[0_0_15px_rgba(57,215,255,0.3)]">
+                <div className="font-display text-3xl sm:text-4xl font-black text-[#00F0FF] drop-shadow-[0_0_15px_rgba(0, 240, 255,0.3)]">
                   {active.statValue}
                 </div>
               </div>
 
               <Link
                 href={active.ctaHref}
-                className="inline-flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg bg-[#39D7FF]/15 border border-[#39D7FF]/40 text-[#39D7FF] text-xs font-bold uppercase tracking-widest hover:bg-[#39D7FF] hover:text-[#06112F] transition-all"
+                className="inline-flex items-center justify-center gap-2 w-full px-4 py-3 rounded-lg bg-[#00F0FF]/15 border border-[#00F0FF]/40 text-[#00F0FF] text-xs font-bold uppercase tracking-widest hover:bg-[#00F0FF] hover:text-[#030A12] transition-all"
               >
                 {active.ctaLabel}
                 <ArrowUpRight size={14} />

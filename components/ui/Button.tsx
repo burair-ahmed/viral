@@ -35,8 +35,8 @@ export default function Button({
   };
 
   const variantStyles = {
-    glow: "bg-gradient-to-r from-[#168BFF] to-[#0E6BD6] text-[#FFFFFF] hover:shadow-[0_0_25px_rgba(57,215,255,0.4)] hover:scale-[1.02] border border-transparent active:scale-95",
-    sheen: "bg-transparent text-[#168BFF] border border-[#168BFF] hover:bg-accent-cyan-glow/10 hover:text-[#39D7FF] hover:border-[#39D7FF] hover:shadow-[0_0_20px_rgba(57,215,255,0.3)] active:scale-95",
+    glow: "bg-gradient-to-r from-[#00B8D4] to-[#008B9E] text-[#FFFFFF] hover:shadow-[0_0_25px_rgba(0, 240, 255,0.4)] hover:scale-[1.02] border border-transparent active:scale-95",
+    sheen: "bg-transparent text-[#00B8D4] border border-[#00B8D4] hover:bg-accent-cyan-glow/10 hover:text-[#00F0FF] hover:border-[#00F0FF] hover:shadow-[0_0_20px_rgba(0, 240, 255,0.3)] active:scale-95",
   };
 
   const content = (

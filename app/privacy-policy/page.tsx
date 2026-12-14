@@ -16,16 +16,16 @@ export default function PrivacyPolicyPage() {
       {/* Breadcrumb / Back button */}
       <Link
         href="/"
-        className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-[#39D7FF] uppercase mb-8 hover:text-white transition-colors"
+        className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-[#00F0FF] uppercase mb-8 hover:text-white transition-colors"
       >
         <ArrowLeft size={14} /> Back to Home
       </Link>
 
       <div className="flex items-center gap-3 mb-4">
-        <div className="w-10 h-10 rounded-lg bg-accent-cyan-glow/15 border border-accent-cyan-dim/30 flex items-center justify-center text-[#39D7FF]">
+        <div className="w-10 h-10 rounded-lg bg-accent-cyan-glow/15 border border-accent-cyan-dim/30 flex items-center justify-center text-[#00F0FF]">
           <ShieldCheck size={22} />
         </div>
-        <span className="text-xs font-bold uppercase tracking-widest text-[#39D7FF]">
+        <span className="text-xs font-bold uppercase tracking-widest text-[#00F0FF]">
           Legal & Compliance
         </span>
       </div>
@@ -79,7 +79,7 @@ export default function PrivacyPolicyPage() {
 
         {/* IMPORTANT SECTION FOR GOOGLE ADSENSE COMPLIANCE */}
         <section className="space-y-4 p-6 rounded-xl border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-sm">
-          <div className="flex items-center gap-2 text-[#39D7FF]">
+          <div className="flex items-center gap-2 text-[#00F0FF]">
             <Lock size={18} />
             <h2 className="font-display text-lg sm:text-xl font-bold uppercase tracking-wide">
               3. Google AdSense & Third-Party Advertising Cookies
@@ -100,7 +100,7 @@ export default function PrivacyPolicyPage() {
                 href="https://www.google.com/settings/ads"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#39D7FF] underline hover:text-white"
+                className="text-[#00F0FF] underline hover:text-white"
               >
                 Google Ads Settings
               </a>
@@ -113,7 +113,7 @@ export default function PrivacyPolicyPage() {
                 href="https://www.aboutads.info/choices/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#39D7FF] underline hover:text-white"
+                className="text-[#00F0FF] underline hover:text-white"
               >
                 www.aboutads.info
               </a>
@@ -176,7 +176,7 @@ export default function PrivacyPolicyPage() {
             <p className="text-white/70">Plot C/10/C, Street 7, Badar Commercial Phase 5, DHA, Karachi, Sindh 75500, Pakistan</p>
             <p className="text-white/70">
               Email:{" "}
-              <a href="mailto:info@viralmarketingsolution.com" className="text-[#39D7FF] underline">
+              <a href="mailto:info@viralmarketingsolution.com" className="text-[#00F0FF] underline">
                 info@viralmarketingsolution.com
               </a>
             </p>

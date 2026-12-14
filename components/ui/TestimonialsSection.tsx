@@ -111,15 +111,15 @@ const testimonialsCol2: Testimonial[] = [
 
 function TestimonialCard({ item }: { item: Testimonial }) {
   return (
-    <div className="w-full rounded-2xl border border-accent-cyan-dim/20 bg-bg-secondary/40 backdrop-blur-md p-5 flex flex-col justify-between gap-3 shadow-lg hover:border-[#39D7FF]/40 hover:shadow-[0_0_20px_rgba(57,215,255,0.15)] transition-all duration-300">
+    <div className="w-full rounded-2xl border border-accent-cyan-dim/20 bg-bg-secondary/40 backdrop-blur-md p-5 flex flex-col justify-between gap-3 shadow-lg hover:border-[#00F0FF]/40 hover:shadow-[0_0_20px_rgba(0, 240, 255,0.15)] transition-all duration-300">
       {/* Top row: Stars & Badge */}
       <div className="flex items-center justify-between gap-2">
-        <div className="flex items-center gap-1 text-[#39D7FF]">
+        <div className="flex items-center gap-1 text-[#00F0FF]">
           {Array.from({ length: 5 }).map((_, i) => (
-            <Star key={i} size={14} fill="#39D7FF" />
+            <Star key={i} size={14} fill="#00F0FF" />
           ))}
         </div>
-        <span className="text-[10px] font-bold tracking-wider uppercase px-2.5 py-0.5 rounded-full bg-accent-cyan-glow/15 border border-accent-cyan-dim/30 text-[#39D7FF]">
+        <span className="text-[10px] font-bold tracking-wider uppercase px-2.5 py-0.5 rounded-full bg-accent-cyan-glow/15 border border-accent-cyan-dim/30 text-[#00F0FF]">
           {item.tag}
         </span>
       </div>
@@ -132,7 +132,7 @@ function TestimonialCard({ item }: { item: Testimonial }) {
       {/* Author info */}
       <div className="flex items-center gap-3 pt-2 border-t border-accent-cyan-dim/10">
         <div
-          className={`w-9 h-9 rounded-full bg-gradient-to-tr ${item.avatarBg} flex items-center justify-center font-display font-bold text-xs text-white shadow-[0_0_10px_rgba(57,215,255,0.25)] border border-white/20 shrink-0`}
+          className={`w-9 h-9 rounded-full bg-gradient-to-tr ${item.avatarBg} flex items-center justify-center font-display font-bold text-xs text-white shadow-[0_0_10px_rgba(0, 240, 255,0.25)] border border-white/20 shrink-0`}
         >
           {item.initials}
         </div>
@@ -163,8 +163,8 @@ export default function TestimonialsSection() {
         {/* LEFT COLUMN: Heading & Subheading */}
         <div className="lg:col-span-5 flex flex-col items-start text-left">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-sm text-xs font-bold uppercase tracking-widest text-[#168BFF] mb-6">
-            <Sparkles size={12} className="text-[#39D7FF]" />
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-sm text-xs font-bold uppercase tracking-widest text-[#00B8D4] mb-6">
+            <Sparkles size={12} className="text-[#00F0FF]" />
             What Our Clients Say
           </div>
 
@@ -172,7 +172,7 @@ export default function TestimonialsSection() {
           <h2 className="font-display text-3xl sm:text-5xl font-black uppercase tracking-tight leading-[1.05] text-[#FFFFFF] mb-6">
             Real brands. <br />
             Real people. <br />
-            <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(57,215,255,0.45)]">
+            <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.45)]">
               Viral results.
             </span>
           </h2>
@@ -185,15 +185,15 @@ export default function TestimonialsSection() {
           {/* Trust Highlights */}
           <div className="flex flex-col gap-3 mb-8 w-full">
             <div className="flex items-center gap-3 text-xs sm:text-sm text-[#FFFFFF]/80 font-medium">
-              <CheckCircle2 size={16} className="text-[#39D7FF] shrink-0" />
+              <CheckCircle2 size={16} className="text-[#00F0FF] shrink-0" />
               <span>4.9 / 5 average rating across 50+ launched campaigns</span>
             </div>
             <div className="flex items-center gap-3 text-xs sm:text-sm text-[#FFFFFF]/80 font-medium">
-              <CheckCircle2 size={16} className="text-[#39D7FF] shrink-0" />
+              <CheckCircle2 size={16} className="text-[#00F0FF] shrink-0" />
               <span>Over 15M+ organic views generated for partner brands</span>
             </div>
             <div className="flex items-center gap-3 text-xs sm:text-sm text-[#FFFFFF]/80 font-medium">
-              <CheckCircle2 size={16} className="text-[#39D7FF] shrink-0" />
+              <CheckCircle2 size={16} className="text-[#00F0FF] shrink-0" />
               <span>Zero wasted budget — every campaign engineered to scale</span>
             </div>
           </div>
@@ -235,10 +235,10 @@ export default function TestimonialsSection() {
           `}</style>
 
           {/* Top blur gradient overlay blending into bg */}
-          <div className="pointer-events-none absolute top-0 left-0 right-0 h-28 bg-gradient-to-b from-[#06112F] via-[#06112F]/80 to-transparent z-20 backdrop-blur-[1px]" />
+          <div className="pointer-events-none absolute top-0 left-0 right-0 h-28 bg-gradient-to-b from-[#030A12] via-[#030A12]/80 to-transparent z-20 backdrop-blur-[1px]" />
 
           {/* Bottom blur gradient overlay blending into bg */}
-          <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-28 bg-gradient-to-t from-[#06112F] via-[#06112F]/80 to-transparent z-20 backdrop-blur-[1px]" />
+          <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-28 bg-gradient-to-t from-[#030A12] via-[#030A12]/80 to-transparent z-20 backdrop-blur-[1px]" />
 
           {/* Grid of the two sliders */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 h-full">

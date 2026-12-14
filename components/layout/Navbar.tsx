@@ -55,8 +55,8 @@ export default function Navbar() {
               className="relative w-full bg-gradient-to-r from-bg-secondary via-accent-cyan-glow/30 to-bg-secondary border-b border-accent-cyan-dim/20 py-2 px-4 text-center overflow-hidden z-50 backdrop-blur-md"
             >
               <div className="max-w-7xl mx-auto flex items-center justify-center gap-2 sm:gap-3 text-xs pr-6 sm:pr-0">
-                <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-accent-cyan-glow/20 border border-accent-cyan-dim/40 text-[10px] font-bold text-[#39D7FF] uppercase tracking-wider shrink-0">
-                  <Sparkles size={11} className="text-[#39D7FF] animate-pulse" />
+                <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-accent-cyan-glow/20 border border-accent-cyan-dim/40 text-[10px] font-bold text-[#00F0FF] uppercase tracking-wider shrink-0">
+                  <Sparkles size={11} className="text-[#00F0FF] animate-pulse" />
                   Special Offer
                 </span>
 
@@ -66,7 +66,7 @@ export default function Navbar() {
 
                 <Link
                   href="/contact"
-                  className="hidden sm:inline-flex items-center gap-1 font-bold text-[11px] sm:text-xs text-[#39D7FF] hover:text-white transition-colors duration-200 uppercase tracking-wider shrink-0 group ml-1"
+                  className="hidden sm:inline-flex items-center gap-1 font-bold text-[11px] sm:text-xs text-[#00F0FF] hover:text-white transition-colors duration-200 uppercase tracking-wider shrink-0 group ml-1"
                 >
                   <span className="underline underline-offset-2">Claim Now</span>
                   <ArrowRight size={12} className="group-hover:translate-x-0.5 transition-transform" />
@@ -105,14 +105,14 @@ export default function Navbar() {
                   key={item.href}
                   href={item.href}
                   className={`relative font-sans text-sm font-semibold tracking-wider transition-colors duration-300 uppercase ${
-                    isActive ? "text-[#168BFF]" : "text-[#FFFFFF]/80 hover:text-[#39D7FF]"
+                    isActive ? "text-[#00B8D4]" : "text-[#FFFFFF]/80 hover:text-[#00F0FF]"
                   }`}
                 >
                   {item.label}
                   {/* Underline grow effect */}
                   <span
-                    className={`absolute -bottom-1.5 left-1/2 -translate-x-1/2 h-[2px] bg-gradient-to-r from-[#168BFF] to-[#39D7FF] transition-all duration-300 rounded-full ${
-                      isActive ? "w-full shadow-[0_0_10px_rgba(57,215,255,0.4)]" : "w-0 group-hover:w-full"
+                    className={`absolute -bottom-1.5 left-1/2 -translate-x-1/2 h-[2px] bg-gradient-to-r from-[#00B8D4] to-[#00F0FF] transition-all duration-300 rounded-full ${
+                      isActive ? "w-full shadow-[0_0_10px_rgba(0, 240, 255,0.4)]" : "w-0 group-hover:w-full"
                     }`}
                   />
                 </Link>
@@ -130,7 +130,7 @@ export default function Navbar() {
           {/* Mobile Menu Toggle Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 text-[#FFFFFF] hover:text-[#168BFF] transition-colors focus:outline-none"
+            className="md:hidden p-2 text-[#FFFFFF] hover:text-[#00B8D4] transition-colors focus:outline-none"
             aria-label="Toggle Menu"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
@@ -147,7 +147,7 @@ export default function Navbar() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-0 bg-[#06112F]/95 backdrop-blur-lg z-30 md:hidden flex flex-col justify-center px-8"
+            className="fixed inset-0 bg-[#030A12]/95 backdrop-blur-lg z-30 md:hidden flex flex-col justify-center px-8"
           >
             <div className="absolute top-24 left-1/2 -translate-x-1/2 w-4/5 h-[1px] bg-accent-cyan-dim/20" />
             <nav className="flex flex-col gap-8 text-center">
@@ -164,7 +164,7 @@ export default function Navbar() {
                     <Link
                       href={item.href}
                       className={`text-2xl font-display font-bold tracking-widest uppercase ${
-                        isActive ? "text-[#168BFF]" : "text-[#FFFFFF] hover:text-[#168BFF]"
+                        isActive ? "text-[#00B8D4]" : "text-[#FFFFFF] hover:text-[#00B8D4]"
                       }`}
                     >
                       {item.label}

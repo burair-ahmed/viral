@@ -71,7 +71,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#06112F",
+  themeColor: "#030A12",
   width: "device-width",
   initialScale: 1,
 };
@@ -159,7 +159,7 @@ export default function RootLayout({
       </head>
       <body
         suppressHydrationWarning
-        className={`${inter.variable} ${spaceGrotesk.variable} ${caveat.variable} font-sans antialiased text-[#FFFFFF] bg-[#06112F] overflow-x-hidden`}
+        className={`${inter.variable} ${spaceGrotesk.variable} ${caveat.variable} font-sans antialiased text-[#FFFFFF] bg-[#030A12] overflow-x-hidden`}
       >
         <Suspense fallback={null}>
           <EzoicRouteListener />
