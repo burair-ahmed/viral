@@ -111,7 +111,7 @@ const testimonialsCol2: Testimonial[] = [
 
 function TestimonialCard({ item }: { item: Testimonial }) {
   return (
-    <div className="w-full rounded-2xl border border-accent-cyan-dim/20 bg-bg-secondary/40 backdrop-blur-md p-5 flex flex-col justify-between gap-3 shadow-lg hover:border-[#00F0FF]/40 hover:shadow-[0_0_20px_rgba(0, 240, 255,0.15)] transition-all duration-300">
+    <div className="w-full rounded-2xl border border-accent-cyan-dim/20 bg-bg-secondary/40 backdrop-blur-md p-5 flex flex-col justify-between gap-3 shadow-lg hover:border-[#00F0FF]/40 hover:shadow-[0_0_20px_rgba(0,240,255,0.15)] transition-all duration-300">
       {/* Top row: Stars & Badge */}
       <div className="flex items-center justify-between gap-2">
         <div className="flex items-center gap-1 text-[#00F0FF]">
@@ -132,7 +132,7 @@ function TestimonialCard({ item }: { item: Testimonial }) {
       {/* Author info */}
       <div className="flex items-center gap-3 pt-2 border-t border-accent-cyan-dim/10">
         <div
-          className={`w-9 h-9 rounded-full bg-gradient-to-tr ${item.avatarBg} flex items-center justify-center font-display font-bold text-xs text-white shadow-[0_0_10px_rgba(0, 240, 255,0.25)] border border-white/20 shrink-0`}
+          className={`w-9 h-9 rounded-full bg-gradient-to-tr ${item.avatarBg} flex items-center justify-center font-display font-bold text-xs text-white shadow-[0_0_10px_rgba(0,240,255,0.25)] border border-white/20 shrink-0`}
         >
           {item.initials}
         </div>
@@ -172,7 +172,7 @@ export default function TestimonialsSection() {
           <h2 className="font-display text-3xl sm:text-5xl font-black uppercase tracking-tight leading-[1.05] text-[#FFFFFF] mb-6">
             Real brands. <br />
             Real people. <br />
-            <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.45)]">
+            <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0,240,255,0.45)]">
               Viral results.
             </span>
           </h2>

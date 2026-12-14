@@ -49,7 +49,7 @@ export default function FloatingBackToTop() {
           <button
             onClick={scrollToTop}
             aria-label="Back to top"
-            className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-bg-secondary/90 border border-accent-cyan-dim/40 text-accent-cyan hover:text-[#00F0FF] hover:border-[#00F0FF] shadow-[0_0_20px_rgba(0, 184, 212,0.3)] hover:shadow-[0_0_25px_rgba(0, 240, 255,0.6)] backdrop-blur-md flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95"
+            className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-bg-secondary/90 border border-accent-cyan-dim/40 text-accent-cyan hover:text-[#00F0FF] hover:border-[#00F0FF] shadow-[0_0_20px_rgba(0,184,212,0.3)] hover:shadow-[0_0_25px_rgba(0,240,255,0.6)] backdrop-blur-md flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95"
           >
             <ArrowUp
               size={20}

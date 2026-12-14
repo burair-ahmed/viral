@@ -35,7 +35,7 @@ export default function BlogIndexPage() {
         </div>
 
         <h1 className="font-display text-4xl sm:text-6xl md:text-7xl font-black uppercase tracking-tight max-w-4xl mx-auto leading-[0.95] mb-6 text-white">
-          Insights, Strategy & <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.45)]">Playbooks</span>
+          Insights, Strategy & <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0,240,255,0.45)]">Playbooks</span>
         </h1>
 
         <p className="text-base sm:text-xl text-[#FFFFFF]/75 max-w-2xl mx-auto leading-relaxed font-sans mb-8">
@@ -65,7 +65,7 @@ export default function BlogIndexPage() {
 
         <Link
           href={`/blog/${featuredPost.slug}`}
-          className="group block relative rounded-2xl border border-accent-cyan-dim/30 bg-gradient-to-br from-bg-secondary/60 via-bg-primary to-bg-secondary/40 backdrop-blur-md overflow-hidden p-8 sm:p-12 hover:border-[#00F0FF]/50 hover:shadow-[0_0_35px_rgba(0, 240, 255,0.2)] transition-all duration-300"
+          className="group block relative rounded-2xl border border-accent-cyan-dim/30 bg-gradient-to-br from-bg-secondary/60 via-bg-primary to-bg-secondary/40 backdrop-blur-md overflow-hidden p-8 sm:p-12 hover:border-[#00F0FF]/50 hover:shadow-[0_0_35px_rgba(0,240,255,0.2)] transition-all duration-300"
         >
           <div className="absolute inset-0 bg-circuit-grid opacity-20 pointer-events-none" />
           <div className="relative z-10 flex flex-col lg:flex-row gap-8 items-start justify-between">
@@ -137,7 +137,7 @@ export default function BlogIndexPage() {
             <Link
               key={post.slug}
               href={`/blog/${post.slug}`}
-              className="group flex flex-col justify-between rounded-xl border border-accent-cyan-dim/20 bg-bg-secondary/40 backdrop-blur-md p-6 sm:p-8 hover:border-[#00F0FF]/40 hover:shadow-[0_0_25px_rgba(0, 240, 255,0.15)] transition-all duration-300"
+              className="group flex flex-col justify-between rounded-xl border border-accent-cyan-dim/20 bg-bg-secondary/40 backdrop-blur-md p-6 sm:p-8 hover:border-[#00F0FF]/40 hover:shadow-[0_0_25px_rgba(0,240,255,0.15)] transition-all duration-300"
             >
               <div className="space-y-4">
                 <div className="flex items-center justify-between gap-2">
@@ -199,7 +199,7 @@ export default function BlogIndexPage() {
               key={index}
               className="rounded-xl border border-accent-cyan-dim/20 bg-bg-secondary/30 backdrop-blur-sm p-6 text-center flex flex-col items-center"
             >
-              <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#00F0FF] mb-4 shadow-[0_0_20px_rgba(0, 240, 255,0.25)]">
+              <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#00F0FF] mb-4 shadow-[0_0_20px_rgba(0,240,255,0.25)]">
                 <Image src={author.avatar} alt={author.name} fill className="object-cover" />
               </div>
               <h3 className="font-display text-lg font-bold uppercase text-white">{author.name}</h3>

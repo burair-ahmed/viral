@@ -100,7 +100,7 @@ export default function PlatformsSection() {
         </div>
         <h2 className="font-display text-3xl sm:text-5xl font-black uppercase tracking-tight text-white mb-4">
           Where we create <br />
-          <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.45)]">
+          <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0,240,255,0.45)]">
             unfair organic advantages
           </span>
         </h2>
@@ -119,7 +119,7 @@ export default function PlatformsSection() {
               onClick={() => setActiveTab(platform.id)}
               className={`px-5 py-3 rounded-xl font-display text-xs sm:text-sm font-bold uppercase tracking-wider transition-all duration-300 ${
                 isActive
-                  ? "bg-accent-cyan text-bg-primary shadow-[0_0_20px_rgba(0, 184, 212,0.4)] scale-105"
+                  ? "bg-accent-cyan text-bg-primary shadow-[0_0_20px_rgba(0,184,212,0.4)] scale-105"
                   : "bg-bg-secondary/40 text-white/70 border border-accent-cyan-dim/20 hover:text-white hover:border-accent-cyan-dim/50"
               }`}
             >
@@ -130,7 +130,7 @@ export default function PlatformsSection() {
       </div>
 
       {/* Active Platform Detail Showcase */}
-      <div className="relative rounded-3xl border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-xl p-8 md:p-12 shadow-[0_0_40px_rgba(0, 184, 212,0.15)] overflow-hidden">
+      <div className="relative rounded-3xl border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-xl p-8 md:p-12 shadow-[0_0_40px_rgba(0,184,212,0.15)] overflow-hidden">
         <div
           className={`absolute inset-0 bg-gradient-to-br ${currentPlatform.gradient} transition-all duration-700 pointer-events-none`}
         />
@@ -181,7 +181,7 @@ export default function PlatformsSection() {
                 <span className="text-xs font-bold uppercase tracking-widest text-white/50 mb-2">
                   {currentPlatform.statLabel}
                 </span>
-                <span className="font-display text-5xl sm:text-6xl font-black text-accent-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.4)] mb-4">
+                <span className="font-display text-5xl sm:text-6xl font-black text-accent-cyan drop-shadow-[0_0_20px_rgba(0,240,255,0.4)] mb-4">
                   {currentPlatform.stat}
                 </span>
                 <p className="text-xs text-white/60 leading-relaxed mb-6">

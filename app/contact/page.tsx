@@ -71,7 +71,7 @@ export default function Contact() {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 w-[300px] h-[300px] bg-accent-cyan/5 rounded-full blur-[100px] pointer-events-none" />
         
         <h1 className="font-display text-4xl sm:text-6xl font-black uppercase tracking-tight max-w-4xl mx-auto mb-4 leading-none">
-          Let&apos;s talk about your <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.45)]">business</span>
+          Let&apos;s talk about your <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0,240,255,0.45)]">business</span>
         </h1>
         <p className="text-sm sm:text-base text-[#FFFFFF]/60 max-w-xl mx-auto leading-relaxed">
           Whether you have a clear goal or are just starting out, we are here to help. Fill in the form below and we will get back to you within 24 hours.
@@ -226,7 +226,7 @@ export default function Contact() {
                             onClick={() => setValue("budget", opt.value)}
                             className={`px-4 py-3 rounded-lg border text-xs font-bold uppercase tracking-wider text-center transition-all duration-300 ${
                               isSelected
-                                ? "bg-accent-cyan-glow/15 border-[#00F0FF] text-[#00F0FF] shadow-[0_0_15px_rgba(0, 240, 255,0.25)]"
+                                ? "bg-accent-cyan-glow/15 border-[#00F0FF] text-[#00F0FF] shadow-[0_0_15px_rgba(0,240,255,0.25)]"
                                 : "bg-bg-primary/50 border-accent-cyan-dim/15 text-[#FFFFFF]/60 hover:border-accent-cyan-dim/30"
                             }`}
                           >
@@ -281,10 +281,10 @@ export default function Contact() {
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, ease: "easeOut" }}
-                className="rounded-xl border border-[#00F0FF]/30 bg-bg-secondary/40 backdrop-blur-sm p-12 text-center flex flex-col items-center gap-6 shadow-[0_0_30px_rgba(0, 240, 255,0.2)]"
+                className="rounded-xl border border-[#00F0FF]/30 bg-bg-secondary/40 backdrop-blur-sm p-12 text-center flex flex-col items-center gap-6 shadow-[0_0_30px_rgba(0,240,255,0.2)]"
               >
                 {/* Glowing Outer Circle */}
-                <div className="w-20 h-20 rounded-full bg-accent-cyan-glow/15 border-2 border-[#00F0FF] flex items-center justify-center shadow-[0_0_20px_rgba(0, 240, 255,0.4)]">
+                <div className="w-20 h-20 rounded-full bg-accent-cyan-glow/15 border-2 border-[#00F0FF] flex items-center justify-center shadow-[0_0_20px_rgba(0,240,255,0.4)]">
                   {/* Drawing SVG Checkmark */}
                   <svg
                     className="w-10 h-10 text-[#00F0FF]"

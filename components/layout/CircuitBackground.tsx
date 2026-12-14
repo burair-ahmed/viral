@@ -104,7 +104,7 @@ export default function CircuitBackground() {
       ctx.clearRect(0, 0, width, height);
 
       // 1. Draw grid backdrop (very faint)
-      ctx.strokeStyle = "rgba(0, 184, 212, 0.015)";
+      ctx.strokeStyle = "rgba(0,184,212, 0.015)";
       ctx.lineWidth = 1;
       const gridSize = 60;
       for (let x = 0; x < width; x += gridSize) {
@@ -135,7 +135,7 @@ export default function CircuitBackground() {
         // Draw nodes
         ctx.beginPath();
         ctx.arc(node.x, node.y, node.radius, 0, Math.PI * 2);
-        ctx.fillStyle = "rgba(0, 184, 212, 0.15)";
+        ctx.fillStyle = "rgba(0,184,212, 0.15)";
         ctx.fill();
       });
 
@@ -151,7 +151,7 @@ export default function CircuitBackground() {
         ctx.lineTo(midX, conn.to.y);
         ctx.lineTo(conn.to.x, conn.to.y);
         
-        ctx.strokeStyle = "rgba(0, 184, 212, 0.05)";
+        ctx.strokeStyle = "rgba(0,184,212, 0.05)";
         ctx.lineWidth = 1;
         ctx.stroke();
 

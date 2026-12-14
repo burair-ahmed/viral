@@ -93,7 +93,7 @@ export default function About() {
         </motion.div>
 
         <h1 className="font-display text-4xl sm:text-6xl md:text-7xl font-black uppercase tracking-tight max-w-4xl mx-auto leading-[0.95] mb-6">
-          We help brands grow <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.45)]">online</span>
+          We help brands grow <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0,240,255,0.45)]">online</span>
         </h1>
         <p className="text-base sm:text-xl text-[#FFFFFF]/75 max-w-2xl mx-auto leading-relaxed font-sans">
           We are a digital marketing agency based in Karachi. We help businesses reach more customers through social media, content creation, and online campaigns that actually work.
@@ -247,10 +247,10 @@ export default function About() {
                     style={{ width: "280px" }}
                   >
                     {/* Card above the spine */}
-                    <div className="w-56 rounded-xl border border-accent-cyan-dim/15 bg-bg-secondary/50 backdrop-blur-sm p-5 hover:border-[#00F0FF]/40 hover:shadow-[0_0_15px_rgba(0, 240, 255,0.15)] transition-all duration-300 mb-6 group">
+                    <div className="w-56 rounded-xl border border-accent-cyan-dim/15 bg-bg-secondary/50 backdrop-blur-sm p-5 hover:border-[#00F0FF]/40 hover:shadow-[0_0_15px_rgba(0,240,255,0.15)] transition-all duration-300 mb-6 group">
                       <span className={`inline-block text-xs font-bold uppercase tracking-widest rounded-full px-3 py-1 mb-3 ${
                         index === milestones.length - 1
-                          ? "text-[#00F0FF] bg-[#00F0FF]/10 border border-[#00F0FF]/30 shadow-[0_0_10px_rgba(0, 240, 255,0.2)]"
+                          ? "text-[#00F0FF] bg-[#00F0FF]/10 border border-[#00F0FF]/30 shadow-[0_0_10px_rgba(0,240,255,0.2)]"
                           : "text-accent-cyan bg-accent-cyan/10 border border-accent-cyan-dim/20"
                       }`}>
                         {milestone.tag}

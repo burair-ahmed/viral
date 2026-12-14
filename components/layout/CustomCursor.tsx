@@ -70,13 +70,13 @@ export default function CustomCursor() {
     hover: {
       width: 48,
       height: 48,
-      backgroundColor: "rgba(0, 240, 255, 0.12)",
+      backgroundColor: "rgba(0,240,255, 0.12)",
       border: "2px solid #00F0FF",
     },
     view: {
       width: 72,
       height: 72,
-      backgroundColor: "rgba(0, 240, 255, 0.15)",
+      backgroundColor: "rgba(0,240,255, 0.15)",
       border: "2px solid #00F0FF",
     },
   };
@@ -92,7 +92,7 @@ export default function CustomCursor() {
         }}
       />
       <motion.div
-        className="fixed top-0 left-0 rounded-full pointer-events-none z-[9998] flex items-center justify-center -translate-x-1/2 -translate-y-1/2 hidden md:flex text-[9px] font-bold tracking-widest text-[#00F0FF] uppercase font-sans drop-shadow-[0_0_8px_rgba(0, 240, 255,0.6)]"
+        className="fixed top-0 left-0 rounded-full pointer-events-none z-[9998] flex items-center justify-center -translate-x-1/2 -translate-y-1/2 hidden md:flex text-[9px] font-bold tracking-widest text-[#00F0FF] uppercase font-sans drop-shadow-[0_0_8px_rgba(0,240,255,0.6)]"
         style={{
           x: cursorXSpring,
           y: cursorYSpring,

@@ -69,7 +69,7 @@ export default function ComparisonSection() {
         </div>
         <h2 className="font-display text-3xl sm:text-5xl font-black uppercase tracking-tight text-white mb-4">
           Why traditional marketing <br />
-          <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.45)]">
+          <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0,240,255,0.45)]">
             is failing your brand
           </span>
         </h2>
@@ -113,7 +113,7 @@ export default function ComparisonSection() {
         </div>
 
         {/* Viral Marketing Card (Winning) */}
-        <div className="rounded-2xl border-2 border-accent-cyan bg-bg-secondary/50 backdrop-blur-md p-6 sm:p-8 flex flex-col justify-between shadow-[0_0_30px_rgba(0, 184, 212,0.25)] relative overflow-hidden">
+        <div className="rounded-2xl border-2 border-accent-cyan bg-bg-secondary/50 backdrop-blur-md p-6 sm:p-8 flex flex-col justify-between shadow-[0_0_30px_rgba(0,184,212,0.25)] relative overflow-hidden">
           {/* Neon Corner Accent */}
           <div className="absolute top-0 right-0 w-32 h-32 bg-accent-cyan/20 rounded-full blur-2xl pointer-events-none" />
 
@@ -153,7 +153,7 @@ export default function ComparisonSection() {
         {pillars.map((pillar, index) => (
           <div
             key={index}
-            className="rounded-2xl border border-accent-cyan-dim/20 bg-bg-secondary/30 backdrop-blur-md p-6 flex flex-col justify-between hover:border-[#00F0FF]/50 hover:shadow-[0_0_25px_rgba(0, 240, 255,0.15)] transition-all duration-300"
+            className="rounded-2xl border border-accent-cyan-dim/20 bg-bg-secondary/30 backdrop-blur-md p-6 flex flex-col justify-between hover:border-[#00F0FF]/50 hover:shadow-[0_0_25px_rgba(0,240,255,0.15)] transition-all duration-300"
           >
             <div>
               <div className="w-12 h-12 rounded-xl bg-accent-cyan-glow/15 border border-accent-cyan-dim/30 flex items-center justify-center mb-4 shadow-glow/10">

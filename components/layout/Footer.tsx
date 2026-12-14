@@ -1,9 +1,11 @@
 "use client";
 
+import { useState, useEffect } from "react";
 import Link from "next/link";
-import { motion } from "framer-motion";
-import { MapPin, Mail, Phone } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+import { MapPin, Mail, Phone, X, CheckCircle2, ArrowRight } from "lucide-react";
 import Logo from "../ui/logo";
+import { servicesData, type ServiceItem } from "@/lib/services-data";
 
 const footerLinks = [
   {
@@ -18,18 +20,6 @@ const footerLinks = [
     ],
   },
   {
-    title: "Services",
-    links: [
-      { label: "Meta Ads", href: "/services" },
-      { label: "Social Media Marketing", href: "/services" },
-      { label: "Website Development", href: "/services" },
-      { label: "Graphic Designing", href: "/services" },
-      { label: "AI Content & Automation", href: "/services" },
-      { label: "UGC Ads Creation", href: "/services" },
-      { label: "Video Editing", href: "/services" },
-    ],
-  },
-  {
     title: "Legal & Trust",
     links: [
       { label: "Privacy Policy", href: "/privacy-policy" },
@@ -41,6 +31,16 @@ const footerLinks = [
 ];
 
 export default function Footer() {
+  const [selectedService, setSelectedService] = useState<ServiceItem | null>(null);
+
+  useEffect(() => {
+    if (!selectedService) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSelectedService(null);
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [selectedService]);
   const socialLinks = [
     {
       icon: (
@@ -123,7 +123,7 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   aria-label={social.label}
                   whileHover={{ rotate: 10, scale: 1.1 }}
-                  className="w-10 h-10 rounded-lg bg-bg-secondary border border-accent-cyan-dim/20 flex items-center justify-center text-[#FFFFFF]/80 hover:text-[#00F0FF] hover:border-[#00F0FF] transition-all duration-300 shadow-glow/10 hover:shadow-[0_0_15px_rgba(0, 240, 255,0.3)]"
+                  className="w-10 h-10 rounded-lg bg-bg-secondary border border-accent-cyan-dim/20 flex items-center justify-center text-[#FFFFFF]/80 hover:text-[#00F0FF] hover:border-[#00F0FF] transition-all duration-300 shadow-glow/10 hover:shadow-[0_0_15px_rgba(0,240,255,0.3)]"
                 >
                   {social.icon}
                 </motion.a>
@@ -132,7 +132,47 @@ export default function Footer() {
           </div>
 
           {/* Quick Links Columns */}
-          {footerLinks.map((group, groupIndex) => (
+          {footerLinks.slice(0, 1).map((group, groupIndex) => (
+            <div key={groupIndex} className="flex flex-col gap-4">
+              <h3 className="font-display text-sm font-bold tracking-widest text-accent-cyan uppercase">
+                {group.title}
+              </h3>
+              <ul className="flex flex-col gap-2.5">
+                {group.links.map((link, linkIndex) => (
+                  <li key={linkIndex}>
+                    <Link
+                      href={link.href}
+                      className="text-sm text-[#FFFFFF]/75 hover:text-[#00F0FF] hover:pl-1 transition-all duration-300"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+
+          {/* Services Column (opens detail popup) */}
+          <div className="flex flex-col gap-4">
+            <h3 className="font-display text-sm font-bold tracking-widest text-accent-cyan uppercase">
+              Services
+            </h3>
+            <ul className="flex flex-col gap-2.5">
+              {servicesData.map((service) => (
+                <li key={service.slug}>
+                  <button
+                    type="button"
+                    onClick={() => setSelectedService(service)}
+                    className="text-left text-sm text-[#FFFFFF]/75 hover:text-[#00F0FF] hover:pl-1 transition-all duration-300 cursor-pointer"
+                  >
+                    {service.shortLabel}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {footerLinks.slice(1).map((group, groupIndex) => (
             <div key={groupIndex} className="flex flex-col gap-4">
               <h3 className="font-display text-sm font-bold tracking-widest text-accent-cyan uppercase">
                 {group.title}
@@ -163,6 +203,77 @@ export default function Footer() {
           </p>
         </div>
       </div>
+
+      {/* Footer Service Detail Popup */}
+      <AnimatePresence>
+        {selectedService && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={() => setSelectedService(null)}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/75 backdrop-blur-md p-4"
+          >
+            <motion.div
+              initial={{ opacity: 0, scale: 0.94, y: 12 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.94, y: 12 }}
+              transition={{ duration: 0.2 }}
+              onClick={(e) => e.stopPropagation()}
+              className="relative w-full max-w-lg rounded-2xl border border-accent-cyan-dim/35 bg-[#071624] p-6 sm:p-8 shadow-[0_0_50px_rgba(0,240,255,0.2)] text-left"
+            >
+              <button
+                type="button"
+                onClick={() => setSelectedService(null)}
+                aria-label="Close service details"
+                className="absolute top-4 right-4 p-2 rounded-lg text-white/50 hover:text-[#00F0FF] hover:bg-white/5 transition-colors cursor-pointer"
+              >
+                <X size={18} />
+              </button>
+
+              <span className="inline-block text-[11px] font-bold uppercase tracking-widest text-[#00F0FF] mb-2">
+                Service Overview
+              </span>
+              <h4 className="font-display text-2xl font-black uppercase text-white mb-1 pr-8">
+                {selectedService.title}
+              </h4>
+              <p className="text-sm font-semibold text-[#00B8D4] mb-4">
+                {selectedService.tagline}
+              </p>
+              <p className="text-sm text-white/75 leading-relaxed mb-5">
+                {selectedService.description}
+              </p>
+
+              <div className="space-y-2 mb-6">
+                {selectedService.features.map((feat) => (
+                  <div key={feat} className="flex items-center gap-2.5 text-xs sm:text-sm text-white/85">
+                    <CheckCircle2 size={15} className="text-[#00F0FF] shrink-0" />
+                    <span>{feat}</span>
+                  </div>
+                ))}
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-3">
+                <Link
+                  href="/contact"
+                  onClick={() => setSelectedService(null)}
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#00B8D4] bg-gradient-to-r from-[#00B8D4] to-[#008B9E] text-white text-xs font-bold uppercase tracking-widest hover:shadow-[0_0_20px_rgba(0,240,255,0.4)] transition-all"
+                >
+                  Book This Service
+                  <ArrowRight size={14} />
+                </Link>
+                <Link
+                  href={`/services#${selectedService.slug}`}
+                  onClick={() => setSelectedService(null)}
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg border border-[#00B8D4]/40 text-[#00F0FF] text-xs font-bold uppercase tracking-widest hover:bg-[#00B8D4]/10 transition-all"
+                >
+                  View Details
+                </Link>
+              </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </footer>
   );
 }

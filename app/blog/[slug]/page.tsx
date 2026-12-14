@@ -298,7 +298,7 @@ export default async function BlogPostPage({ params }: PageProps) {
 
       {/* Author Bio Box */}
       <div className="p-6 sm:p-8 my-12 rounded-2xl border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-md flex flex-col sm:flex-row gap-6 items-center sm:items-start text-center sm:text-left">
-        <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#00F0FF] shrink-0 shadow-[0_0_20px_rgba(0, 240, 255,0.25)]">
+        <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-[#00F0FF] shrink-0 shadow-[0_0_20px_rgba(0,240,255,0.25)]">
           <Image src={post.author.avatar} alt={post.author.name} fill className="object-cover" />
         </div>
         <div className="space-y-2">

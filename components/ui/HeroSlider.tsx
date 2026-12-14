@@ -147,7 +147,7 @@ export default function HeroSlider() {
       onMouseLeave={() => setIsPaused(false)}
     >
       {/* Outer Card with Cyber Glow */}
-      <div className="relative rounded-2xl md:rounded-3xl border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-xl p-6 sm:p-8 md:p-10 shadow-[0_0_50px_rgba(0, 184, 212,0.15)] overflow-hidden">
+      <div className="relative rounded-2xl md:rounded-3xl border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-xl p-6 sm:p-8 md:p-10 shadow-[0_0_50px_rgba(0,184,212,0.15)] overflow-hidden">
         {/* Ambient background gradient */}
         <div
           className={`absolute inset-0 bg-gradient-to-br ${slide.gradient} transition-all duration-700 pointer-events-none`}
@@ -280,7 +280,7 @@ export default function HeroSlider() {
 
             {/* Right Video / Visual Card Mockup */}
             <div className="lg:col-span-5 flex justify-center w-full">
-              <div className="relative w-full max-w-[320px] aspect-[9/13] rounded-2xl border-2 border-accent-cyan-dim/40 bg-gradient-to-b from-[#071624] to-[#030A12] p-4 flex flex-col justify-between overflow-hidden shadow-[0_0_30px_rgba(0, 184, 212,0.25)]">
+              <div className="relative w-full max-w-[320px] aspect-[9/13] rounded-2xl border-2 border-accent-cyan-dim/40 bg-gradient-to-b from-[#071624] to-[#030A12] p-4 flex flex-col justify-between overflow-hidden shadow-[0_0_30px_rgba(0,184,212,0.25)]">
                 {/* Circuit Grid texture */}
                 <div className="absolute inset-0 bg-circuit-grid opacity-25 pointer-events-none" />
 
@@ -297,7 +297,7 @@ export default function HeroSlider() {
 
                 {/* Center Visual: Animated Play Soundwave */}
                 <div className="relative z-10 flex flex-col items-center justify-center gap-4 my-auto">
-                  <div className="w-16 h-16 rounded-full bg-accent-cyan-glow/25 border-2 border-[#00F0FF] flex items-center justify-center text-[#00F0FF] shadow-[0_0_25px_rgba(0, 240, 255,0.4)] hover:scale-110 transition-transform cursor-pointer">
+                  <div className="w-16 h-16 rounded-full bg-accent-cyan-glow/25 border-2 border-[#00F0FF] flex items-center justify-center text-[#00F0FF] shadow-[0_0_25px_rgba(0,240,255,0.4)] hover:scale-110 transition-transform cursor-pointer">
                     <Play size={24} fill="#00F0FF" className="ml-1" />
                   </div>
 
@@ -346,7 +346,7 @@ export default function HeroSlider() {
                 aria-label={`Go to slide ${idx + 1}`}
                 className={`transition-all duration-300 rounded-full h-2 ${
                   current === idx
-                    ? "w-8 sm:w-12 bg-gradient-to-r from-accent-cyan to-[#00F0FF] shadow-[0_0_10px_rgba(0, 240, 255,0.6)]"
+                    ? "w-8 sm:w-12 bg-gradient-to-r from-accent-cyan to-[#00F0FF] shadow-[0_0_10px_rgba(0,240,255,0.6)]"
                     : "w-2 bg-white/20 hover:bg-white/40"
                 }`}
               />

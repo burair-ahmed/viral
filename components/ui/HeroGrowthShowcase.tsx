@@ -108,7 +108,7 @@ export default function HeroGrowthShowcase() {
 
   return (
     <div className="w-full max-w-5xl mx-auto mt-10 px-2 sm:px-0 text-left">
-      <div className="relative rounded-2xl border border-accent-cyan-dim/25 bg-bg-secondary/40 backdrop-blur-xl p-5 sm:p-8 shadow-[0_0_50px_rgba(0, 184, 212,0.12)] overflow-hidden">
+      <div className="relative rounded-2xl border border-accent-cyan-dim/25 bg-bg-secondary/40 backdrop-blur-xl p-5 sm:p-8 shadow-[0_0_50px_rgba(0,184,212,0.12)] overflow-hidden">
         <div className="absolute -top-24 -right-24 w-64 h-64 bg-accent-cyan/10 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute -bottom-24 -left-24 w-64 h-64 bg-[#00B8D4]/10 rounded-full blur-3xl pointer-events-none" />
 
@@ -129,7 +129,7 @@ export default function HeroGrowthShowcase() {
                   onClick={() => setActiveId(pillar.id)}
                   className={`px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer border ${
                     isSelected
-                      ? "bg-[#00F0FF]/15 border-[#00F0FF] text-[#00F0FF] shadow-[0_0_15px_rgba(0, 240, 255,0.2)]"
+                      ? "bg-[#00F0FF]/15 border-[#00F0FF] text-[#00F0FF] shadow-[0_0_15px_rgba(0,240,255,0.2)]"
                       : "bg-white/5 border-white/10 text-white/60 hover:text-white hover:border-white/25"
                   }`}
                 >
@@ -182,7 +182,7 @@ export default function HeroGrowthShowcase() {
                 <span className="text-[11px] font-bold uppercase tracking-widest text-white/45 block mb-1">
                   {active.statLabel}
                 </span>
-                <div className="font-display text-3xl sm:text-4xl font-black text-[#00F0FF] drop-shadow-[0_0_15px_rgba(0, 240, 255,0.3)]">
+                <div className="font-display text-3xl sm:text-4xl font-black text-[#00F0FF] drop-shadow-[0_0_15px_rgba(0,240,255,0.3)]">
                   {active.statValue}
                 </div>
               </div>

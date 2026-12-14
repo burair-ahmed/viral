@@ -25,7 +25,7 @@ export default function Logo({ className = "", width = 200, height = 64, showTex
           width={width}
           height={height}
           style={{ height: `${height}px`, width: "auto" }}
-          className="object-contain filter transition-all duration-300 group-hover:drop-shadow-[0_0_12px_rgba(0, 240, 255,0.6)]"
+          className="object-contain filter transition-all duration-300 group-hover:drop-shadow-[0_0_12px_rgba(0,240,255,0.6)]"
           priority
         />
       </motion.div>

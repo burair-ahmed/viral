@@ -62,7 +62,7 @@ export default function NotFound() {
           initial={{ opacity: 0, y: -15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-bg-secondary/70 border border-accent-cyan/30 text-accent-highlight text-xs font-mono uppercase tracking-widest backdrop-blur-md mb-6 shadow-[0_0_15px_rgba(0, 184, 212,0.2)]"
+          className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-bg-secondary/70 border border-accent-cyan/30 text-accent-highlight text-xs font-mono uppercase tracking-widest backdrop-blur-md mb-6 shadow-[0_0_15px_rgba(0,184,212,0.2)]"
         >
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#00F0FF] opacity-75"></span>
@@ -84,10 +84,10 @@ export default function NotFound() {
 
           {/* 404 Typography */}
           <div className="relative font-display font-black text-8xl sm:text-9xl md:text-[13rem] leading-none tracking-tighter">
-            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white via-[#8ec5fc] to-[#00B8D4] drop-shadow-[0_0_35px_rgba(0, 184, 212,0.45)]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white via-[#8ec5fc] to-[#00B8D4] drop-shadow-[0_0_35px_rgba(0,184,212,0.45)]">
               4
             </span>
-            <span className="relative inline-block text-transparent bg-clip-text bg-gradient-to-b from-[#00F0FF] via-[#00B8D4] to-[#071624] drop-shadow-[0_0_45px_rgba(0, 240, 255,0.6)] mx-1">
+            <span className="relative inline-block text-transparent bg-clip-text bg-gradient-to-b from-[#00F0FF] via-[#00B8D4] to-[#071624] drop-shadow-[0_0_45px_rgba(0,240,255,0.6)] mx-1">
               0
               {/* Radar pulse scanning effect inside the zero */}
               <motion.span
@@ -103,7 +103,7 @@ export default function NotFound() {
                 className="absolute inset-2 sm:inset-4 rounded-full border border-[#00F0FF]/40 pointer-events-none -z-10"
               />
             </span>
-            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white via-[#8ec5fc] to-[#00B8D4] drop-shadow-[0_0_35px_rgba(0, 184, 212,0.45)]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-b from-white via-[#8ec5fc] to-[#00B8D4] drop-shadow-[0_0_35px_rgba(0,184,212,0.45)]">
               4
             </span>
           </div>
@@ -181,7 +181,7 @@ export default function NotFound() {
                 <Link
                   key={idx}
                   href={item.href}
-                  className="group relative p-5 rounded-xl bg-[#071624]/40 border border-accent-cyan-dim/20 hover:border-accent-cyan/60 backdrop-blur-md transition-all duration-300 hover:shadow-[0_0_25px_rgba(0, 184, 212,0.25)] hover:-translate-y-1 flex flex-col justify-between"
+                  className="group relative p-5 rounded-xl bg-[#071624]/40 border border-accent-cyan-dim/20 hover:border-accent-cyan/60 backdrop-blur-md transition-all duration-300 hover:shadow-[0_0_25px_rgba(0,184,212,0.25)] hover:-translate-y-1 flex flex-col justify-between"
                 >
                   {/* Subtle hover gradient flare */}
                   <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-accent-cyan/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />

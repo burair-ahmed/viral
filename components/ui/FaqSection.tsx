@@ -63,7 +63,7 @@ export default function FaqSection() {
         </div>
         <h2 className="font-display text-3xl sm:text-5xl font-black uppercase tracking-tight text-white mb-4">
           Everything you need <br />
-          <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.45)]">
+          <span className="text-gradient-cyan drop-shadow-[0_0_20px_rgba(0,240,255,0.45)]">
             to know before scaling
           </span>
         </h2>
@@ -81,7 +81,7 @@ export default function FaqSection() {
               key={index}
               className={`rounded-2xl border transition-all duration-300 overflow-hidden ${
                 isOpen
-                  ? "border-[#00F0FF]/50 bg-bg-secondary/50 shadow-[0_0_25px_rgba(0, 240, 255,0.15)]"
+                  ? "border-[#00F0FF]/50 bg-bg-secondary/50 shadow-[0_0_25px_rgba(0,240,255,0.15)]"
                   : "border-accent-cyan-dim/20 bg-bg-secondary/25 hover:border-accent-cyan-dim/40"
               }`}
             >

@@ -101,7 +101,7 @@ export default function Home() {
                 ease: [0.215, 0.61, 0.355, 1],
               }}
               className={`inline-block mr-3 sm:mr-5 ${word.toLowerCase() === "viral"
-                ? "text-gradient-cyan drop-shadow-[0_0_20px_rgba(0, 240, 255,0.45)]"
+                ? "text-gradient-cyan drop-shadow-[0_0_20px_rgba(0,240,255,0.45)]"
                 : ""
                 }`}
             >
@@ -212,7 +212,7 @@ export default function Home() {
                 value={stat.value}
                 decimals={stat.decimals}
                 suffix={stat.suffix}
-                className="text-4xl sm:text-6xl font-display font-black text-accent-cyan drop-shadow-[0_0_15px_rgba(0, 240, 255,0.4)] mb-2"
+                className="text-4xl sm:text-6xl font-display font-black text-accent-cyan drop-shadow-[0_0_15px_rgba(0,240,255,0.4)] mb-2"
               />
               <span className="text-xs sm:text-sm font-sans tracking-wider uppercase text-[#FFFFFF]/60 font-semibold max-w-[150px]">
                 {stat.label}

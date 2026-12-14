@@ -6,5 +6,5 @@ export const transitionConfig = {
   glowColor: "#00B8D4",
   glowBloom: "#00F0FF",
   voidColor: "#030A12",
-  borderColor: "rgba(0, 184, 212, 0.45)",
+  borderColor: "rgba(0,184,212, 0.45)",
 };

@@ -88,7 +88,7 @@ export default function PodcastPage() {
 
         {/* Main Title */}
         <h1 className="font-display text-4xl sm:text-6xl md:text-8xl font-black uppercase tracking-tight max-w-5xl mx-auto leading-[0.95] mb-6 text-white">
-          The Viral Podcast <span className="text-gradient-cyan drop-shadow-[0_0_25px_rgba(0, 240, 255,0.45)]">PK</span>
+          The Viral Podcast <span className="text-gradient-cyan drop-shadow-[0_0_25px_rgba(0,240,255,0.45)]">PK</span>
         </h1>
 
         {/* Tagline */}
@@ -154,7 +154,7 @@ export default function PodcastPage() {
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             {/* Host Photo & Badges */}
             <div className="lg:col-span-5 flex flex-col items-center text-center">
-              <div className="relative w-48 h-48 sm:w-64 sm:h-64 rounded-2xl overflow-hidden border-2 border-[#00F0FF] shadow-[0_0_40px_rgba(0, 240, 255,0.3)] mb-6">
+              <div className="relative w-48 h-48 sm:w-64 sm:h-64 rounded-2xl overflow-hidden border-2 border-[#00F0FF] shadow-[0_0_40px_rgba(0,240,255,0.3)] mb-6">
                 <Image
                   src={podcastInfo.host.avatar}
                   alt={podcastInfo.host.name}
@@ -233,7 +233,7 @@ export default function PodcastPage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-16">
 
           {/* Card 1 — Jinn & Ruqyah Cases */}
-          <div className="group flex flex-col rounded-2xl border-2 border-accent-cyan-dim/40 bg-gradient-to-br from-bg-secondary/70 via-bg-primary/95 to-bg-secondary/50 overflow-hidden shadow-[0_0_30px_rgba(0, 240, 255,0.12)] hover:shadow-[0_0_45px_rgba(0, 240, 255,0.22)] transition-shadow duration-300">
+          <div className="group flex flex-col rounded-2xl border-2 border-accent-cyan-dim/40 bg-gradient-to-br from-bg-secondary/70 via-bg-primary/95 to-bg-secondary/50 overflow-hidden shadow-[0_0_30px_rgba(0,240,255,0.12)] hover:shadow-[0_0_45px_rgba(0,240,255,0.22)] transition-shadow duration-300">
 
             {/* Thumbnail — half-width so it renders at its native resolution */}
             {featuredEpisode.thumbnailUrl && (
@@ -318,7 +318,7 @@ export default function PodcastPage() {
           </div>
 
           {/* Card 2 — Karachi / Faheem Siddique */}
-          <div className="group flex flex-col rounded-2xl border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-md overflow-hidden hover:border-[#00F0FF]/40 hover:shadow-[0_0_30px_rgba(0, 240, 255,0.15)] transition-all duration-300">
+          <div className="group flex flex-col rounded-2xl border border-accent-cyan-dim/30 bg-bg-secondary/40 backdrop-blur-md overflow-hidden hover:border-[#00F0FF]/40 hover:shadow-[0_0_30px_rgba(0,240,255,0.15)] transition-all duration-300">
 
             {/* Thumbnail */}
             {secondaryEpisode.thumbnailUrl && (
@@ -338,7 +338,7 @@ export default function PodcastPage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-bg-primary/80 via-transparent to-transparent" />
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-14 h-14 rounded-full bg-[#00F0FF]/90 group-hover:bg-[#00F0FF] shadow-[0_0_28px_rgba(0, 240, 255,0.5)] flex items-center justify-center transition-all duration-300 group-hover:scale-110">
+                  <div className="w-14 h-14 rounded-full bg-[#00F0FF]/90 group-hover:bg-[#00F0FF] shadow-[0_0_28px_rgba(0,240,255,0.5)] flex items-center justify-center transition-all duration-300 group-hover:scale-110">
                     <Play size={22} fill="#030A12" className="ml-0.5" />
                   </div>
                 </div>
@@ -431,7 +431,7 @@ export default function PodcastPage() {
           {remainingEpisodes.map((ep) => (
             <div
               key={ep.id}
-              className="group rounded-2xl border border-accent-cyan-dim/20 bg-bg-secondary/40 backdrop-blur-md overflow-hidden flex flex-col hover:border-[#00F0FF]/40 hover:shadow-[0_0_25px_rgba(0, 240, 255,0.15)] transition-all duration-300"
+              className="group rounded-2xl border border-accent-cyan-dim/20 bg-bg-secondary/40 backdrop-blur-md overflow-hidden flex flex-col hover:border-[#00F0FF]/40 hover:shadow-[0_0_25px_rgba(0,240,255,0.15)] transition-all duration-300"
             >
               {/* Episode Thumbnail */}
               {ep.thumbnailUrl ? (
@@ -548,7 +548,7 @@ export default function PodcastPage() {
 
       {/* 6. GUEST & SPONSORSHIP INQUIRY CTA */}
       <section className="w-full max-w-5xl mx-auto px-6 pb-28 pt-8">
-        <div className="rounded-3xl border border-accent-cyan-dim/30 bg-gradient-to-br from-bg-secondary/70 via-bg-primary to-bg-secondary/90 p-8 sm:p-14 text-center flex flex-col items-center shadow-[0_0_50px_rgba(0, 184, 212,0.2)]">
+        <div className="rounded-3xl border border-accent-cyan-dim/30 bg-gradient-to-br from-bg-secondary/70 via-bg-primary to-bg-secondary/90 p-8 sm:p-14 text-center flex flex-col items-center shadow-[0_0_50px_rgba(0,184,212,0.2)]">
           <span className="text-xs font-bold uppercase tracking-widest text-[#00F0FF] mb-3">
             Be Part of The Conversation
           </span>
