@@ -122,14 +122,14 @@ export default function About() {
             transition={{ duration: 0.5 }}
             className="w-4/5 h-4/5 relative rounded-lg border border-accent-cyan-dim/30 overflow-hidden shadow-glow"
           >
-            <div className="absolute inset-0 bg-accent-cyan/10 z-10 mix-blend-color" />
-            {/* Abstract visual representations of data flow */}
-            <div className="absolute inset-0 flex flex-col justify-center items-center text-center p-8 bg-gradient-to-br from-[#071624]/90 to-[#030A12]/90">
-              <span className="font-script text-accent-cyan text-4xl mb-2">Let&apos;s make it viral</span>
-              <span className="font-display font-black text-[#FFFFFF]/30 text-5xl uppercase tracking-widest leading-none">
-                VIRAL LAB
-              </span>
-            </div>
+            <div className="absolute inset-0 bg-accent-cyan/10 z-10 mix-blend-color pointer-events-none" />
+            <Image
+              src="/about-viral-lab.webp"
+              alt="Viral Marketing Global Growth Engine"
+              fill
+              className="object-cover"
+              priority
+            />
           </motion.div>
         </div>
       </section>
@@ -222,7 +222,9 @@ export default function About() {
             <h2 className="font-display text-2xl sm:text-4xl font-black uppercase tracking-tight text-[#FFFFFF]">
               How We Got Here
             </h2>
-            <p className="text-xs text-[#FFFFFF]/30 mt-3 tracking-widest uppercase">Scroll to explore â†’</p>
+            <p className="text-sm text-[#FFFFFF]/60 mt-3 max-w-xl mx-auto">
+              From our first creative sprints in Karachi to building repeatable content engines and multi-platform growth campaigns across the region.
+            </p>
           </div>
 
           {/* Horizontal scrollable timeline */}
