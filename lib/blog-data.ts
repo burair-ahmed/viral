@@ -1525,5 +1525,243 @@ A guide that sits in a folder is useless. We:
 Writing the guide takes us about 3 to 4 hours per client. It saves much more than that in revisions. Approval rounds drop because the client has already agreed on how the brand should sound, and anyone on the team can pick up the account without a long handover.
     `,
   },
+  {
+    slug: "brand-awareness-vs-conversion-campaigns-google-ads",
+    title: "Brand Awareness vs. Conversion Campaigns on Google Ads: How to Choose",
+    excerpt:
+      "Mixing up awareness and conversion goals is the fastest way to waste ad spend. Here is how we decide which Google Ads campaign to run first based on demand, budget, and sales cycle.",
+    category: "Paid Advertising",
+    readTime: "5 min read",
+    date: "December 16, 2026",
+    author: authors.armash,
+    coverGradient: "from-cyan-500/20 via-blue-600/10 to-transparent",
+    tags: ["Google Ads", "Paid Advertising", "Conversion Campaigns", "Brand Awareness", "Pakistan Marketing"],
+    keyTakeaways: [
+      "Awareness campaigns optimize for reach and recall; conversion campaigns optimize for calls, forms, WhatsApp inquiries, or sales.",
+      "On a tight monthly budget, start with a single focused Search conversion campaign targeting people already looking for what you sell.",
+      "Keep awareness and conversion in separate campaigns with separate budgets so one cannot swallow the other's spend.",
+      "Start every account with a written 30-day success definition agreed upon by both the client and agency.",
+    ],
+    content: `
+A new client once asked us to "run Google Ads so people know about us." We set up a campaign, ran it over two weeks, and got plenty of impressions. Then the client asked, "So where are the customers?"
+
+We had answered the wrong question. They said "awareness," but what they wanted was sales. Here's how we now tell the two apart before spending anything.
+
+## What Each Type of Campaign Is For
+
+Awareness campaigns aim to get your brand in front of as many relevant people as possible. Success is reach, impressions, and recall. Nobody is expected to buy that day.
+
+Conversion campaigns aim for an action: a call, a form, a WhatsApp message, or a purchase. Success is cost per lead or cost per sale.
+
+Mixing them up is the most common mistake we see. Judge an awareness campaign by sales and it looks like a failure. Judge a conversion campaign by impressions and it looks like a success while the money disappears.
+
+## Our Decision Questions
+
+We ask the client four things:
+
+1. Does anyone search for this kind of business already? If yes, conversion campaigns on Search can capture that demand. If nobody knows the category exists, awareness comes first.
+2. Does the brand have a name people recognise? A new brand often needs awareness before search ads can work.
+3. What's the budget? A very small budget spread across awareness gets lost. We'd rather put it into one focused conversion campaign.
+4. What does the sales cycle look like? Buying a pair of shoes is quick. Hiring a law firm or buying machinery takes weeks, so awareness helps long before the sale.
+
+## What We Recommend by Situation
+
+| Situation | What We'd Start With |
+|---|---|
+| Established demand, small budget | Conversion (Search) |
+| New brand, new category | Awareness first, then conversion |
+| Long sales cycle (B2B, services) | Both, with retargeting |
+| Product launch | Awareness for 2 to 4 weeks, then conversion |
+| Very tight budget | Conversion only, no awareness |
+
+This table is our own judgment from the accounts we've managed, not a rule.
+
+## Make Them Work Together
+
+The best results we've seen come from running both in sequence. Awareness brings people in. Then we show conversion ads to the people who engaged: those who watched a video, visited the site, or searched the brand name afterward.
+
+We keep the two in separate campaigns with separate budgets and goals, so one can't swallow the other's spend.
+
+## What Went Wrong
+
+- We reported impressions to a client who wanted leads: The numbers were large and meant nothing to them.
+- We spread a small budget across too many campaigns: None had enough data to learn from.
+- We didn't set the goal in writing: The client and our team had different definitions of success.
+- We targeted too widely: Our awareness ad reached people across the country for a business that served one city.
+
+> If we did it again, we'd start every account with one sentence agreed by both sides: "For the next 30 days, this campaign succeeds if ___."
+
+## A Simple Starting Point for a Small Budget
+
+If you only have a small monthly budget, start with a single conversion campaign aimed at people already searching for what you sell. Add awareness once that's working and you have budget to spare.
+    `,
+  },
+  {
+    slug: "how-to-measure-brand-awareness-without-big-budget",
+    title: "How to Measure Brand Awareness (Without a Big Research Budget)",
+    excerpt:
+      "Reach tells you who scrolled past; awareness tells you who remembers. Here are the five low-cost signals and the simple 3-question poll we use to measure brand recall.",
+    category: "Content Strategy",
+    readTime: "5 min read",
+    date: "December 16, 2026",
+    author: authors.dai,
+    coverGradient: "from-cyan-500/20 via-blue-600/10 to-transparent",
+    tags: ["Brand Awareness", "Marketing Analytics", "Branded Search", "Attribution", "Small Business"],
+    keyTakeaways: [
+      "Don't confuse reach with awareness — track branded search, direct traffic, social mentions, saves, and 'How did you hear about us?' replies.",
+      "Always record a pre-campaign baseline across all six metrics before spending a rupee.",
+      "A simple 3-question poll to a few hundred target customers reveals whether people recognize your name, not just your logo.",
+      "Report 3–4 trend lines on a single page alongside budget spent rather than overwhelming clients with dashboards.",
+    ],
+    content: `
+"How do we know people are actually aware of us?" A client asked us this after three months of content and ads. We showed them reach and impressions. They said, "That's how many people saw it. Does anyone remember it?"
+
+Fair question. Brand awareness is hard to measure, but small businesses can get useful signals without paying for expensive studies.
+
+## Reach Isn't Awareness
+
+Reach tells you how many people saw a post or ad. Awareness means they remember you. Someone can scroll past your ad five times and still not recall your name. So we track a mix of signals, none of which is perfect alone.
+
+## Signals We Track
+
+### 1. Branded Search
+How many people search the brand's name on Google? We watch this in Google Search Console and Google Trends, comparing month to month. If branded searches rise after a campaign, something is working.
+
+### 2. Direct Traffic
+People typing the website address or using a bookmark. A slow rise can show growing recognition, though it's a noisy number.
+
+### 3. Social Growth and Mentions
+Followers matter less than who they are. We look at tags, mentions, shares, and comments where people name the brand without being asked.
+
+### 4. Profile Visits and Saves
+Someone who visits the profile after seeing a post is curious. Someone who saves it is planning to come back.
+
+### 5. Inbound Inquiries That Mention Us
+We ask new leads one question: "How did you hear about us?" Put it on the form or ask on WhatsApp. This is the cheapest and most honest data we have.
+
+## A Tiny Survey Beats Guessing
+
+For one client, we ran a short poll to a few hundred people in their target group. Three questions:
+
+1. Which of these brands have you heard of? (A list including the client)
+2. Where did you hear about it?
+3. What's the first thing you think of?
+
+It was rough and not scientific, but it showed us that people recognised the logo and not the name, which changed our content.
+
+We ran the same poll again after a few months to compare. Even a simple repeat gives a trend.
+
+## Google's Own Measurement Tools
+
+Google offers Brand Lift studies for some video and awareness campaigns, but they usually need a bigger budget to give reliable results. If you run YouTube or Display ads at a small spend, check in your account whether you're eligible rather than assuming.
+
+## Set a Baseline First
+
+The most important step is the one most people skip. Before any campaign starts, record the starting numbers: branded searches, followers, direct traffic, and inquiries. Without a baseline, every later number is meaningless.
+
+We use a simple monthly sheet with six columns: branded search, direct traffic, new followers, mentions, inquiries, and "heard about us from" answers.
+
+## What Went Wrong
+
+- We tracked vanity numbers: Followers and likes made reports look good and told us little.
+- We started measuring after the campaign began, so we had no baseline.
+- We expected results too fast: Awareness shifts over months, not days.
+- We forgot to ask leads where they came from, and lost a few months of useful data.
+
+## How We Report It to Clients
+
+We show three or four numbers on a single page, each with a one-line explanation, and put the trend next to the budget spent. Clients understand a line going up over six months better than a long dashboard.
+    `,
+  },
+  {
+    slug: "ramadan-and-eid-campaign-planning-marketers-timeline",
+    title: "Ramadan and Eid Campaign Planning: A Marketer's Timeline",
+    excerpt:
+      "Starting two weeks before the first Roza puts you behind every competitor in the feed. Here is our 8-week Ramadan and Eid planning timeline — from strategy and approvals to delivery cut-offs.",
+    category: "Content Strategy",
+    readTime: "6 min read",
+    date: "December 16, 2026",
+    author: authors.ashraf,
+    coverGradient: "from-cyan-500/20 via-blue-600/10 to-transparent",
+    tags: ["Ramadan Marketing", "Eid Campaigns", "Campaign Timeline", "Pakistan E-Commerce", "Seasonal Strategy"],
+    keyTakeaways: [
+      "Begin strategy 8 weeks before Ramadan and lock concepts and religious-messaging approvals by week 6.",
+      "Batch-produce creative 4 weeks ahead so your team isn't scrambling during shifted Ramadan working hours.",
+      "Schedule posts around peak Ramadan online windows — right after iftar and before sehri.",
+      "Set clear Eid delivery cut-off dates and keep reserve ad budget for the final 10 days when buying intent peaks.",
+    ],
+    content: `
+The first time we planned a Ramadan campaign, we started two weeks before the first Roza. By the time designs were approved, the moon had been sighted, the competition had already launched, and every feed was full of iftar offers. We posted into a crowd.
+
+Now we start much earlier. Here's the timeline we follow. Ramadan is expected in early February 2027, so if you're reading this soon, the planning window is open right now.
+
+## Why Ramadan Is Different
+
+Ramadan changes how people live, and so how they use their phones. Screen time often goes up late at night and before dawn. Shopping peaks before Eid. Audiences respond to warmth, family, and generosity more than hard selling. A normal campaign calendar doesn't fit.
+
+## The Timeline We Follow
+
+### 8 Weeks Before: Strategy
+- Review last year's results and what we'd change
+- Agree a budget and goals with each client
+- Decide which brands should take part at all (not every brand needs a Ramadan campaign)
+
+### 6 Weeks Before: Concept and Approvals
+- Choose a theme for each brand
+- Write the brand's tone guidelines for the month
+- Get written approval on messaging, especially anything religious
+
+### 4 Weeks Before: Production
+- Shoot and design in advance, in batches
+- Prepare ad creative, landing pages, and offers
+- Line up influencers or micro-influencers, if used
+
+### 2 Weeks Before: Soft Launch
+- Start teasers and build anticipation
+- Test ad creative with small budgets
+- Schedule the first week of content
+
+### During Ramadan: Run and Adjust
+- Post at the times audiences are online, often after iftar and before sehri
+- Keep a small team ready for fast responses
+- Review results weekly
+
+### Last 10 Days: Eid Push
+- Shift to gifts, Eid offers, and delivery deadlines
+- Make cut-off dates for orders very clear
+
+### After Eid: Review
+- Compare results with the goals
+- Write down what worked, while it's fresh
+
+## Content That Fits the Month
+
+- Iftar and sehri related content for food and hospitality brands
+- Helpful content, like schedules, recipes, or tips, for lifestyle and service brands
+- Charity and giving, only when it's genuine and the brand actually does something
+- Behind-the-scenes content showing the team and their iftar moments
+- Eid collections, gifts, and offers for retail and fashion
+
+Keep it respectful. Audiences notice when a brand treats Ramadan as just a sales season.
+
+## Mistakes to Avoid
+
+- Using religious content carelessly: Get approval, and check wording and imagery. If you're unsure, don't use it.
+- Copying generic "Ramadan Mubarak" posts: They're everywhere and add nothing.
+- Posting too much: People are busy, and a few good posts beat daily noise.
+- Ignoring load shedding and delivery timelines when promising offers.
+
+## What Went Wrong for Us
+
+- We started too late in our first year.
+- We promised Eid delivery we couldn't guarantee: Orders arrived late and customers complained.
+- We used the same creative for every brand: The campaigns blended together.
+- We didn't plan for team availability: Working hours shift during the month, and approvals slowed.
+
+## What We'd Do Next Time
+
+Start two months before, set clear delivery cut-offs in advance, and give every brand a different angle. Keep a small budget in reserve for the last ten days, when buying intent usually peaks.
+    `,
+  },
 ];
 
